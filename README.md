@@ -935,7 +935,9 @@ DEPLOY.md                    华为云 (ModelArts) 部署步骤
 
 ## 9. 网盘链接
 
-> **（提交前把这一行换成百度网盘链接，并附提取码）**
+模型权重压缩包（`stm_weights.zip`，约 2.74 GB，解压后约 3.9 GB）：百度网盘 https://pan.baidu.com/s/1vOSpqV4F34Nc-VV-vf8gpA 提取码：iujt
+
+下载后解压到项目根目录，保证 `pretrained_models/FreeVC/...`、`pretrained_models/seed-vc/...` 等目录结构与项目一致；也可以运行 `python scripts/download_models.py` 直接在线下载。
 
 ## 10. 引用
 
