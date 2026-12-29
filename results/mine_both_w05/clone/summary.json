@@ -1,0 +1,66 @@
+{
+  "run": "results/mine_both_w05",
+  "sv_threshold": 0.42444,
+  "source_rule": "next speaker's first test utterance",
+  "purify": "none,reverb",
+  "purifiers": [
+    "reverb"
+  ],
+  "seed": null,
+  "none": {
+    "clean": {
+      "n": 416,
+      "rejection_rate": 0.2524,
+      "rejection_rate_ci95": [
+        0.2131,
+        0.2963
+      ],
+      "sv_victim_mean": 0.4992,
+      "sv_target_mean": 0.0725,
+      "sv_source_mean": 0.1857,
+      "freevc_victim_mean": 0.8318,
+      "freevc_target_mean": 0.6187
+    },
+    "protected": {
+      "n": 416,
+      "rejection_rate": 0.9231,
+      "rejection_rate_ci95": [
+        0.8934,
+        0.945
+      ],
+      "sv_victim_mean": 0.2262,
+      "sv_target_mean": 0.1778,
+      "sv_source_mean": 0.2059,
+      "freevc_victim_mean": 0.7553,
+      "freevc_target_mean": 0.7076
+    }
+  },
+  "reverb": {
+    "clean": {
+      "n": 416,
+      "rejection_rate": 0.4712,
+      "rejection_rate_ci95": [
+        0.4237,
+        0.5192
+      ],
+      "sv_victim_mean": 0.4277,
+      "sv_target_mean": 0.0718,
+      "sv_source_mean": 0.1929,
+      "freevc_victim_mean": 0.8053,
+      "freevc_target_mean": 0.6273
+    },
+    "protected": {
+      "n": 416,
+      "rejection_rate": 0.8918,
+      "rejection_rate_ci95": [
+        0.8583,
+        0.9182
+      ],
+      "sv_victim_mean": 0.2616,
+      "sv_target_mean": 0.1305,
+      "sv_source_mean": 0.2098,
+      "freevc_victim_mean": 0.7599,
+      "freevc_target_mean": 0.6769
+    }
+  }
+}

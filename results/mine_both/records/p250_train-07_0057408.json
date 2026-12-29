@@ -1,0 +1,1 @@
+{"utt_id": "p250_train-07_0057408", "speaker": "p250", "target_speaker": "p364", "seconds": 4.206, "protect_seconds": 7.7594, "freevc_cos_clean_protected": 0.86535, "freevc_to_self_after": 0.83322, "freevc_to_target_before": 0.63703, "freevc_to_target_after": 0.85624, "snr_db": 10.469, "peak": 0.57914}

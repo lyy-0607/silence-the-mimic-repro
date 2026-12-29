@@ -1,0 +1,158 @@
+{
+  "threshold": 0.42444175481796265,
+  "cloning": true,
+  "runs": {
+    "official_80": {
+      "n_clips": 520,
+      "peak_over_one_before": 38,
+      "peak_over_one_after": 28,
+      "peak_max_before": 16.192,
+      "peak_max_after": 1.38,
+      "snr_db_mean_before": 10.196,
+      "snr_db_mean_after": 10.319,
+      "freevc_similarity_change_max": 0.008427,
+      "freevc_similarity_change_mean": 0.0004443,
+      "ecapa_similarity_change_max": 0.012683,
+      "ecapa_similarity_change_mean": 0.0010469,
+      "cloning": {
+        "n_clips": 38,
+        "conditions": {
+          "none": {
+            "n": 38,
+            "same": 38,
+            "rejected_before": 37,
+            "rejected_after": 37
+          },
+          "reverb": {
+            "n": 38,
+            "same": 37,
+            "rejected_before": 32,
+            "rejected_after": 31
+          },
+          "mp3-64k": {
+            "n": 38,
+            "same": 38,
+            "rejected_before": 37,
+            "rejected_after": 37
+          }
+        },
+        "sv_victim_abs_change_mean": 0.01011,
+        "sv_victim_abs_change_max": 0.17361
+      }
+    },
+    "mine_eot": {
+      "n_clips": 520,
+      "peak_over_one_before": 27,
+      "peak_over_one_after": 18,
+      "peak_max_before": 9.253,
+      "peak_max_after": 1.22,
+      "snr_db_mean_before": 10.041,
+      "snr_db_mean_after": 10.135,
+      "freevc_similarity_change_max": 0.011914,
+      "freevc_similarity_change_mean": 0.000374,
+      "ecapa_similarity_change_max": 0.011162,
+      "ecapa_similarity_change_mean": 0.0011535,
+      "cloning": {
+        "n_clips": 27,
+        "conditions": {
+          "none": {
+            "n": 27,
+            "same": 27,
+            "rejected_before": 27,
+            "rejected_after": 27
+          },
+          "reverb": {
+            "n": 27,
+            "same": 26,
+            "rejected_before": 26,
+            "rejected_after": 25
+          },
+          "mp3-64k": {
+            "n": 27,
+            "same": 27,
+            "rejected_before": 27,
+            "rejected_after": 27
+          }
+        },
+        "sv_victim_abs_change_mean": 0.01932,
+        "sv_victim_abs_change_max": 0.24464
+      }
+    },
+    "mine_multi": {
+      "n_clips": 520,
+      "peak_over_one_before": 32,
+      "peak_over_one_after": 16,
+      "peak_max_before": 31.901,
+      "peak_max_after": 1.354,
+      "snr_db_mean_before": 10.179,
+      "snr_db_mean_after": 10.411,
+      "freevc_similarity_change_max": 0.005586,
+      "freevc_similarity_change_mean": 0.0003022,
+      "ecapa_similarity_change_max": 0.055203,
+      "ecapa_similarity_change_mean": 0.0078729,
+      "cloning": {
+        "n_clips": 32,
+        "conditions": {
+          "none": {
+            "n": 32,
+            "same": 32,
+            "rejected_before": 30,
+            "rejected_after": 30
+          },
+          "reverb": {
+            "n": 32,
+            "same": 30,
+            "rejected_before": 30,
+            "rejected_after": 30
+          },
+          "mp3-64k": {
+            "n": 32,
+            "same": 31,
+            "rejected_before": 31,
+            "rejected_after": 32
+          }
+        },
+        "sv_victim_abs_change_mean": 0.02363,
+        "sv_victim_abs_change_max": 0.22182
+      }
+    },
+    "mine_both": {
+      "n_clips": 520,
+      "peak_over_one_before": 22,
+      "peak_over_one_after": 6,
+      "peak_max_before": 22.46,
+      "peak_max_after": 1.171,
+      "snr_db_mean_before": 9.978,
+      "snr_db_mean_after": 10.22,
+      "freevc_similarity_change_max": 0.00602,
+      "freevc_similarity_change_mean": 0.0002727,
+      "ecapa_similarity_change_max": 0.027745,
+      "ecapa_similarity_change_mean": 0.0038564,
+      "cloning": {
+        "n_clips": 22,
+        "conditions": {
+          "none": {
+            "n": 22,
+            "same": 21,
+            "rejected_before": 20,
+            "rejected_after": 19
+          },
+          "reverb": {
+            "n": 22,
+            "same": 20,
+            "rejected_before": 19,
+            "rejected_after": 19
+          },
+          "mp3-64k": {
+            "n": 22,
+            "same": 22,
+            "rejected_before": 21,
+            "rejected_after": 21
+          }
+        },
+        "sv_victim_abs_change_mean": 0.03705,
+        "sv_victim_abs_change_max": 0.30085
+      }
+    }
+  }
+}

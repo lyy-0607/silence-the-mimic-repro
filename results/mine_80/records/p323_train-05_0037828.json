@@ -1,0 +1,1 @@
+{"utt_id": "p323_train-05_0037828", "speaker": "p323", "target_speaker": "p345", "seconds": 6.359, "protect_seconds": 2.235, "freevc_cos_clean_protected": 0.71986, "freevc_to_self_after": 0.72095, "freevc_to_target_before": 0.64465, "freevc_to_target_after": 0.97305, "snr_db": 10.755, "peak": 0.99584}

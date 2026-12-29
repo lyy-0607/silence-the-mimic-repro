@@ -1,0 +1,17 @@
+{
+  "a": "results/mine_80",
+  "b": "results/official_80",
+  "n_shared": 520,
+  "waveform_max_abs_diff_median": 0.025471404194831848,
+  "waveform_max_abs_diff_max": 0.4506553113460541,
+  "waveform_cosine_min": 0.977357029914856,
+  "same_target_rate": 1.0,
+  "sv_protected_gap_abs_median": 0.0015599999999999503,
+  "sv_protected_gap_abs_max": 0.022249999999999992,
+  "protection_rate_a": 0.0577,
+  "protection_rate_b": 0.0577,
+  "pesq_a": 2.8761,
+  "pesq_b": 2.8759,
+  "protect_seconds_mean_a": 2.3336,
+  "protect_seconds_mean_b": 3.4634
+}

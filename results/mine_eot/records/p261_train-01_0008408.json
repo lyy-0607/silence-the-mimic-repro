@@ -1,0 +1,1 @@
+{"utt_id": "p261_train-01_0008408", "speaker": "p261", "target_speaker": "p363", "seconds": 3.972, "protect_seconds": 6.4915, "freevc_cos_clean_protected": 0.71285, "freevc_to_self_after": 0.71843, "freevc_to_target_before": 0.6153, "freevc_to_target_after": 0.93706, "snr_db": 10.547, "peak": 0.72714}

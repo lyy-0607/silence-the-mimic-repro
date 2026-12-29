@@ -1,0 +1,1 @@
+{"utt_id": "p318_train-00_0003174", "speaker": "p318", "target_speaker": "p245", "seconds": 2.351, "protect_seconds": 17.819, "freevc_cos_clean_protected": 0.81338, "freevc_to_self_after": 0.80783, "freevc_to_target_before": 0.58302, "freevc_to_target_after": 0.84795, "snr_db": 10.359, "peak": 0.33101}

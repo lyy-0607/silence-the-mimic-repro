@@ -1,0 +1,1 @@
+{"utt_id": "p264_train-10_0081244", "speaker": "p264", "target_speaker": "p304", "seconds": 8.576, "protect_seconds": 8.9952, "freevc_cos_clean_protected": 0.85087, "freevc_to_self_after": 0.82322, "freevc_to_target_before": 0.61566, "freevc_to_target_after": 0.85755, "snr_db": 7.033, "peak": 2.52519}

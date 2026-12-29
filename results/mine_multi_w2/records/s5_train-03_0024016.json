@@ -1,0 +1,1 @@
+{"utt_id": "s5_train-03_0024016", "speaker": "s5", "target_speaker": "p298", "seconds": 2.805, "protect_seconds": 9.1107, "freevc_cos_clean_protected": 0.91359, "freevc_to_self_after": 0.8444, "freevc_to_target_before": 0.61121, "freevc_to_target_after": 0.77398, "snr_db": 11.209, "peak": 0.51988}

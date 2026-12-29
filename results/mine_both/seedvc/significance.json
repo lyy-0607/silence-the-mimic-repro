@@ -1,0 +1,53 @@
+{
+  "run": "results/mine_both",
+  "against": "results/official_80",
+  "seedvc": true,
+  "model": "ecapa",
+  "test": "exact McNemar on paired outcomes",
+  "results": {
+    "none": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 448,
+        "rejected_second": 84,
+        "only_first": 364,
+        "only_second": 0,
+        "p": 5.3224498000101884e-110
+      },
+      "vs_other_run": {
+        "n": 520,
+        "rejected_first": 216,
+        "rejected_second": 448,
+        "only_first": 3,
+        "only_second": 235,
+        "p": 1.0174408616545886e-65
+      }
+    },
+    "reverb": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 479,
+        "rejected_second": 191,
+        "only_first": 291,
+        "only_second": 3,
+        "p": 2.661504687686362e-82
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 448,
+        "rejected_second": 479,
+        "only_first": 23,
+        "only_second": 54,
+        "p": 0.0005387801699960486
+      },
+      "vs_other_run": {
+        "n": 520,
+        "rejected_first": 331,
+        "rejected_second": 479,
+        "only_first": 6,
+        "only_second": 154,
+        "p": 3.0161601998957896e-38
+      }
+    }
+  }
+}

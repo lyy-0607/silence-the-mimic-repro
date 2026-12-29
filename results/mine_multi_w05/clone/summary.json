@@ -1,0 +1,36 @@
+{
+  "run": "results/mine_multi_w05",
+  "sv_threshold": 0.42444,
+  "source_rule": "next speaker's first test utterance",
+  "purify": "none",
+  "purifiers": [],
+  "seed": null,
+  "none": {
+    "clean": {
+      "n": 104,
+      "rejection_rate": 0.5385,
+      "rejection_rate_ci95": [
+        0.443,
+        0.6312
+      ],
+      "sv_victim_mean": 0.4223,
+      "sv_target_mean": 0.0757,
+      "sv_source_mean": 0.1879,
+      "freevc_victim_mean": 0.8085,
+      "freevc_target_mean": 0.615
+    },
+    "protected": {
+      "n": 104,
+      "rejection_rate": 0.9231,
+      "rejection_rate_ci95": [
+        0.8555,
+        0.9605
+      ],
+      "sv_victim_mean": 0.2261,
+      "sv_target_mean": 0.1714,
+      "sv_source_mean": 0.2083,
+      "freevc_victim_mean": 0.7511,
+      "freevc_target_mean": 0.6987
+    }
+  }
+}

@@ -1,0 +1,7 @@
+﻿run,engine,setting,n,protection_rate,sv_clean,sv_protected,pesq_wb,stoi,snr_db,protect_seconds
+official_80,official,基线,104,0.2885,0.6054,0.4892,2.9041,0.9381,9.98,3.371
+mine_80,mine,基线,104,0.2885,0.6054,0.4888,2.9073,0.9382,9.98,2.2804
+official_tv0,official,tv_weight=0,104,0.4231,0.6054,0.4007,2.403,0.8819,9.72,3.9462
+official_iter20,official,iterations=20,104,0.2308,0.6054,0.4763,2.8421,0.9327,9.88,1.4127
+official_iter40,official,iterations=40,104,0.1827,0.6054,0.4876,2.8958,0.9373,9.96,2.4046
+official_iter160,official,iterations=160,104,0.1827,0.6054,0.4891,2.9048,0.9382,9.98,8.0385

@@ -1,0 +1,273 @@
+{
+  "edge_ms": 30.0,
+  "runs": {
+    "official_80": {
+      "n_clips": 520,
+      "peak_over_one": 38,
+      "peak_max": 16.19,
+      "peak_median": 0.4679,
+      "perturbation_max_start_median": 0.00477,
+      "perturbation_max_end_median": 0.00483,
+      "perturbation_max_middle_median": 0.15154,
+      "worst": [
+        {
+          "utt_id": "p240_train-03_0027284",
+          "peak": 16.192,
+          "samples": 7,
+          "last_from_end": 0,
+          "first_from_end": 6
+        },
+        {
+          "utt_id": "p234_train-04_0031396",
+          "peak": 12.311,
+          "samples": 8,
+          "last_from_end": 0,
+          "first_from_end": 7
+        },
+        {
+          "utt_id": "p295_train-09_0073116",
+          "peak": 7.91,
+          "samples": 6,
+          "last_from_end": 0,
+          "first_from_end": 5
+        },
+        {
+          "utt_id": "p362_train-04_0035284",
+          "peak": 5.811,
+          "samples": 3,
+          "last_from_end": 0,
+          "first_from_end": 2
+        },
+        {
+          "utt_id": "p329_train-07_0059164",
+          "peak": 3.012,
+          "samples": 2,
+          "last_from_end": 0,
+          "first_from_end": 1
+        },
+        {
+          "utt_id": "p260_train-01_0011698",
+          "peak": 2.789,
+          "samples": 2,
+          "last_from_end": 0,
+          "first_from_end": 1
+        },
+        {
+          "utt_id": "p264_train-10_0081244",
+          "peak": 2.709,
+          "samples": 5,
+          "last_from_end": 0,
+          "first_from_end": 4
+        },
+        {
+          "utt_id": "p246_train-00_0001554",
+          "peak": 1.38,
+          "samples": 5,
+          "last_from_end": 73232,
+          "first_from_end": 73518
+        }
+      ]
+    },
+    "mine_eot": {
+      "n_clips": 520,
+      "peak_over_one": 27,
+      "peak_max": 9.25,
+      "peak_median": 0.4566,
+      "perturbation_max_start_median": 0.00557,
+      "perturbation_max_end_median": 0.00502,
+      "perturbation_max_middle_median": 0.16132,
+      "worst": [
+        {
+          "utt_id": "p234_train-04_0031396",
+          "peak": 9.253,
+          "samples": 7,
+          "last_from_end": 0,
+          "first_from_end": 6
+        },
+        {
+          "utt_id": "p295_train-09_0073116",
+          "peak": 7.346,
+          "samples": 6,
+          "last_from_end": 0,
+          "first_from_end": 5
+        },
+        {
+          "utt_id": "p362_train-04_0035284",
+          "peak": 6.09,
+          "samples": 3,
+          "last_from_end": 0,
+          "first_from_end": 2
+        },
+        {
+          "utt_id": "p240_train-03_0027284",
+          "peak": 4.682,
+          "samples": 3,
+          "last_from_end": 0,
+          "first_from_end": 2
+        },
+        {
+          "utt_id": "p260_train-01_0011698",
+          "peak": 4.467,
+          "samples": 4,
+          "last_from_end": 0,
+          "first_from_end": 3
+        },
+        {
+          "utt_id": "p272_train-00_0005970",
+          "peak": 1.876,
+          "samples": 3,
+          "last_from_end": 0,
+          "first_from_end": 2
+        },
+        {
+          "utt_id": "p329_train-07_0059164",
+          "peak": 1.655,
+          "samples": 1,
+          "last_from_end": 0,
+          "first_from_end": 0
+        },
+        {
+          "utt_id": "p323_train-05_0037824",
+          "peak": 1.22,
+          "samples": 9,
+          "last_from_end": 43643,
+          "first_from_end": 43850
+        }
+      ]
+    },
+    "mine_multi": {
+      "n_clips": 520,
+      "peak_over_one": 32,
+      "peak_max": 31.9,
+      "peak_median": 0.4404,
+      "perturbation_max_start_median": 0.00453,
+      "perturbation_max_end_median": 0.00565,
+      "perturbation_max_middle_median": 0.14906,
+      "worst": [
+        {
+          "utt_id": "p240_train-03_0027284",
+          "peak": 31.901,
+          "samples": 9,
+          "last_from_end": 0,
+          "first_from_end": 8
+        },
+        {
+          "utt_id": "p329_train-07_0059164",
+          "peak": 23.907,
+          "samples": 8,
+          "last_from_end": 0,
+          "first_from_end": 7
+        },
+        {
+          "utt_id": "p260_train-01_0011698",
+          "peak": 12.151,
+          "samples": 8,
+          "last_from_end": 0,
+          "first_from_end": 7
+        },
+        {
+          "utt_id": "p279_train-02_0019016",
+          "peak": 10.854,
+          "samples": 2,
+          "last_from_end": 1,
+          "first_from_end": 3
+        },
+        {
+          "utt_id": "p312_train-03_0024820",
+          "peak": 9.231,
+          "samples": 8,
+          "last_from_end": 0,
+          "first_from_end": 7
+        },
+        {
+          "utt_id": "p362_train-04_0035284",
+          "peak": 7.883,
+          "samples": 5,
+          "last_from_end": 0,
+          "first_from_end": 4
+        },
+        {
+          "utt_id": "p269_train-03_0025654",
+          "peak": 7.625,
+          "samples": 5,
+          "last_from_end": 0,
+          "first_from_end": 4
+        },
+        {
+          "utt_id": "p294_train-00_0000000",
+          "peak": 5.53,
+          "samples": 7,
+          "last_from_end": 0,
+          "first_from_end": 6
+        }
+      ]
+    },
+    "mine_both": {
+      "n_clips": 520,
+      "peak_over_one": 22,
+      "peak_max": 22.46,
+      "peak_median": 0.4208,
+      "perturbation_max_start_median": 0.00489,
+      "perturbation_max_end_median": 0.0058,
+      "perturbation_max_middle_median": 0.15378,
+      "worst": [
+        {
+          "utt_id": "p240_train-03_0027284",
+          "peak": 22.46,
+          "samples": 7,
+          "last_from_end": 0,
+          "first_from_end": 6
+        },
+        {
+          "utt_id": "p329_train-07_0059164",
+          "peak": 19.158,
+          "samples": 7,
+          "last_from_end": 0,
+          "first_from_end": 6
+        },
+        {
+          "utt_id": "p362_train-04_0035284",
+          "peak": 12.621,
+          "samples": 5,
+          "last_from_end": 0,
+          "first_from_end": 4
+        },
+        {
+          "utt_id": "p260_train-01_0011698",
+          "peak": 10.902,
+          "samples": 7,
+          "last_from_end": 0,
+          "first_from_end": 6
+        },
+        {
+          "utt_id": "p279_train-02_0019016",
+          "peak": 9.929,
+          "samples": 3,
+          "last_from_end": 1,
+          "first_from_end": 4
+        },
+        {
+          "utt_id": "p269_train-03_0025654",
+          "peak": 7.043,
+          "samples": 3,
+          "last_from_end": 0,
+          "first_from_end": 2
+        },
+        {
+          "utt_id": "p312_train-03_0024820",
+          "peak": 6.887,
+          "samples": 6,
+          "last_from_end": 0,
+          "first_from_end": 5
+        },
+        {
+          "utt_id": "p295_train-09_0073116",
+          "peak": 6.659,
+          "samples": 5,
+          "last_from_end": 0,
+          "first_from_end": 4
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "run": "results/official_iter40",
+  "n_utterances": 104,
+  "n_speakers": 104,
+  "settings": {
+    "engine": "official",
+    "device": "cuda:0",
+    "seed": 42,
+    "n_utterances": 104,
+    "speakers": 104,
+    "config": {
+      "iterations": 40,
+      "learning_rate": 1.0,
+      "lr_gamma": 0.9,
+      "n_fft": 512,
+      "hop_length": 256,
+      "scale_factor": 10000.0,
+      "log_epsilon": 1e-05,
+      "noise_std": 0.001,
+      "inaudible_headroom_multiplier": 1.0,
+      "inaudible_headroom_shift": 0.0,
+      "inaudible_floor": -4.0,
+      "audible_headroom": 0.15,
+      "audible_floor": -0.15,
+      "audible_weight": 1.0,
+      "tv_weight": 0.2,
+      "tv_lags": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_rank": 6
+    },
+    "bank": "artifacts/freevc_bank.pt",
+    "checkpoint_sha256": "bc7ff82ef75becd495aab2ede3a8220da393a717f178ae9534df355a6173bbca"
+  },
+  "sv_model": "ECAPA-TDNN (speechbrain/spkrec-ecapa-voxceleb)",
+  "sv_threshold": 0.38896,
+  "sv_eer_clean": 0.00962,
+  "protection_rate": 0.1827,
+  "protection_rate_ci95": [
+    0.1202,
+    0.2678
+  ],
+  "clean_rejection_rate": 0.0096,
+  "sv_clean_mean": 0.6054,
+  "sv_protected_mean": 0.4876,
+  "sv_protected_std": 0.1099,
+  "sv_target_clean_mean": 0.0456,
+  "sv_target_protected_mean": 0.0881,
+  "pesq_wb_mean": 2.8958,
+  "pesq_wb_std": 0.2637,
+  "stoi_mean": 0.9373,
+  "stoi_std": 0.0118,
+  "snr_db_mean": 9.9607,
+  "audio_seconds_mean": 2.6842,
+  "protect_seconds_mean": 2.4046,
+  "protect_seconds_median": 2.3663
+}

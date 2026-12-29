@@ -1,0 +1,402 @@
+{
+  "quant8": {
+    "label": "8-bit 量化",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 1.9702,
+      "pesq_std": 0.4551,
+      "stoi_mean": 0.8885,
+      "stoi_std": 0.0806
+    },
+    "protected": {
+      "pesq_mean": 1.8429,
+      "pesq_std": 0.4063,
+      "stoi_mean": 0.9064,
+      "stoi_std": 0.0772
+    }
+  },
+  "resample8k": {
+    "label": "8 kHz 降/升采样",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 3.5679,
+      "pesq_std": 0.3488,
+      "stoi_mean": 0.996,
+      "stoi_std": 0.0019
+    },
+    "protected": {
+      "pesq_mean": 3.5671,
+      "pesq_std": 0.3322,
+      "stoi_mean": 0.9953,
+      "stoi_std": 0.0022
+    }
+  },
+  "freqfilter": {
+    "label": "搁架滤波 -30 dB",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 3.5722,
+      "pesq_std": 0.6245,
+      "stoi_mean": 0.9805,
+      "stoi_std": 0.0113
+    },
+    "protected": {
+      "pesq_mean": 3.5964,
+      "pesq_std": 0.5523,
+      "stoi_mean": 0.9828,
+      "stoi_std": 0.0086
+    }
+  },
+  "mp3-64k": {
+    "label": "MP3 ~64 kbps",
+    "kbps": 72.9,
+    "clean": {
+      "pesq_mean": 4.229,
+      "pesq_std": 0.1273,
+      "stoi_mean": 0.9991,
+      "stoi_std": 0.0009
+    },
+    "protected": {
+      "pesq_mean": 4.2589,
+      "pesq_std": 0.1357,
+      "stoi_mean": 0.9991,
+      "stoi_std": 0.001
+    }
+  },
+  "mp3-32k": {
+    "label": "MP3 ~36 kbps",
+    "kbps": 41.1,
+    "clean": {
+      "pesq_mean": 3.8165,
+      "pesq_std": 0.1919,
+      "stoi_mean": 0.9921,
+      "stoi_std": 0.0075
+    },
+    "protected": {
+      "pesq_mean": 3.8509,
+      "pesq_std": 0.1933,
+      "stoi_mean": 0.9926,
+      "stoi_std": 0.008
+    }
+  },
+  "ulaw8k": {
+    "label": "G.711 mu-law 8 kHz 电话编码",
+    "kbps": 64.1,
+    "clean": {
+      "pesq_mean": 3.0229,
+      "pesq_std": 0.3804,
+      "stoi_mean": 0.9772,
+      "stoi_std": 0.0297
+    },
+    "protected": {
+      "pesq_mean": 3.059,
+      "pesq_std": 0.3708,
+      "stoi_mean": 0.9766,
+      "stoi_std": 0.0306
+    }
+  },
+  "flac": {
+    "label": "FLAC 无损 (对照)",
+    "kbps": 130.5,
+    "clean": {
+      "pesq_mean": 4.6439,
+      "pesq_std": 0.0,
+      "stoi_mean": 1.0,
+      "stoi_std": 0.0
+    },
+    "protected": {
+      "pesq_mean": 4.638,
+      "pesq_std": 0.0282,
+      "stoi_mean": 0.9998,
+      "stoi_std": 0.0005
+    }
+  },
+  "opus-26k": {
+    "label": "Opus ~26 kbps",
+    "kbps": 27.4,
+    "clean": {
+      "pesq_mean": 4.494,
+      "pesq_std": 0.0613,
+      "stoi_mean": 0.9871,
+      "stoi_std": 0.0132
+    },
+    "protected": {
+      "pesq_mean": 4.4605,
+      "pesq_std": 0.0904,
+      "stoi_mean": 0.9868,
+      "stoi_std": 0.0147
+    }
+  },
+  "ogg-35k": {
+    "label": "Ogg Vorbis ~35 kbps",
+    "kbps": 30.5,
+    "clean": {
+      "pesq_mean": 3.1499,
+      "pesq_std": 0.2638,
+      "stoi_mean": 0.9822,
+      "stoi_std": 0.0083
+    },
+    "protected": {
+      "pesq_mean": 3.2334,
+      "pesq_std": 0.2387,
+      "stoi_mean": 0.9825,
+      "stoi_std": 0.0091
+    }
+  },
+  "mp3-21k": {
+    "label": "MP3 ~21 kbps",
+    "kbps": 26.1,
+    "clean": {
+      "pesq_mean": 3.2575,
+      "pesq_std": 0.2503,
+      "stoi_mean": 0.9568,
+      "stoi_std": 0.0503
+    },
+    "protected": {
+      "pesq_mean": 3.2732,
+      "pesq_std": 0.2476,
+      "stoi_mean": 0.9614,
+      "stoi_std": 0.0466
+    }
+  },
+  "opus-9k": {
+    "label": "Opus ~9 kbps",
+    "kbps": 7.5,
+    "clean": {
+      "pesq_mean": 2.1864,
+      "pesq_std": 0.2527,
+      "stoi_mean": 0.8732,
+      "stoi_std": 0.0471
+    },
+    "protected": {
+      "pesq_mean": 1.9919,
+      "pesq_std": 0.2199,
+      "stoi_mean": 0.8717,
+      "stoi_std": 0.0452
+    }
+  },
+  "bp300-3400": {
+    "label": "电话带通 300–3400 Hz",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 3.2511,
+      "pesq_std": 0.4499,
+      "stoi_mean": 0.9423,
+      "stoi_std": 0.0121
+    },
+    "protected": {
+      "pesq_mean": 3.2028,
+      "pesq_std": 0.4795,
+      "stoi_mean": 0.9452,
+      "stoi_std": 0.0096
+    }
+  },
+  "smooth": {
+    "label": "5 点滑动平均",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 4.4826,
+      "pesq_std": 0.2457,
+      "stoi_mean": 0.9937,
+      "stoi_std": 0.0022
+    },
+    "protected": {
+      "pesq_mean": 4.458,
+      "pesq_std": 0.2784,
+      "stoi_mean": 0.993,
+      "stoi_std": 0.0022
+    }
+  },
+  "ps+2": {
+    "label": "升高 2 个半音",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": null,
+      "pesq_std": NaN,
+      "stoi_mean": null,
+      "stoi_std": NaN
+    },
+    "protected": {
+      "pesq_mean": null,
+      "pesq_std": NaN,
+      "stoi_mean": null,
+      "stoi_std": NaN
+    }
+  },
+  "pn20db": {
+    "label": "粉红噪声，信噪比 20 dB",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 1.8713,
+      "pesq_std": 0.1857,
+      "stoi_mean": 0.8673,
+      "stoi_std": 0.0767
+    },
+    "protected": {
+      "pesq_mean": 1.8527,
+      "pesq_std": 0.1638,
+      "stoi_mean": 0.8914,
+      "stoi_std": 0.0737
+    }
+  },
+  "babble10db": {
+    "label": "4 人说话噪声，信噪比 10 dB",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 1.3916,
+      "pesq_std": 0.1364,
+      "stoi_mean": 0.8353,
+      "stoi_std": 0.0658
+    },
+    "protected": {
+      "pesq_mean": 1.3989,
+      "pesq_std": 0.1364,
+      "stoi_mean": 0.8503,
+      "stoi_std": 0.0644
+    }
+  },
+  "reverb": {
+    "label": "混响 0.3 s",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 1.5518,
+      "pesq_std": 0.2046,
+      "stoi_mean": 0.8676,
+      "stoi_std": 0.0245
+    },
+    "protected": {
+      "pesq_mean": 1.5376,
+      "pesq_std": 0.194,
+      "stoi_mean": 0.8676,
+      "stoi_std": 0.0249
+    }
+  },
+  "specgate": {
+    "label": "谱门控降噪",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 3.4241,
+      "pesq_std": 0.3461,
+      "stoi_mean": 0.9228,
+      "stoi_std": 0.048
+    },
+    "protected": {
+      "pesq_mean": 3.4717,
+      "pesq_std": 0.3172,
+      "stoi_mean": 0.9358,
+      "stoi_std": 0.0484
+    }
+  },
+  "vad-trim": {
+    "label": "去掉全部静音段",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 4.6439,
+      "pesq_std": 0.0,
+      "stoi_mean": 1.0,
+      "stoi_std": 0.0
+    },
+    "protected": {
+      "pesq_mean": 4.6439,
+      "pesq_std": 0.0,
+      "stoi_mean": 1.0,
+      "stoi_std": 0.0
+    }
+  },
+  "chain-voice": {
+    "label": "语音消息：白噪声 25 dB → MP3 → 电话带通",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 2.0684,
+      "pesq_std": 0.2979,
+      "stoi_mean": 0.8455,
+      "stoi_std": 0.0695
+    },
+    "protected": {
+      "pesq_mean": 2.0436,
+      "pesq_std": 0.2951,
+      "stoi_mean": 0.864,
+      "stoi_std": 0.0654
+    }
+  },
+  "chain-denoise": {
+    "label": "先降噪再压缩：谱门控 → MP3",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 3.3141,
+      "pesq_std": 0.3256,
+      "stoi_mean": 0.9226,
+      "stoi_std": 0.0483
+    },
+    "protected": {
+      "pesq_mean": 3.3584,
+      "pesq_std": 0.3071,
+      "stoi_mean": 0.9355,
+      "stoi_std": 0.0485
+    }
+  },
+  "chain-edit": {
+    "label": "变调后压缩：升高 2 个半音 → MP3",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": null,
+      "pesq_std": NaN,
+      "stoi_mean": null,
+      "stoi_std": NaN
+    },
+    "protected": {
+      "pesq_mean": null,
+      "pesq_std": NaN,
+      "stoi_mean": null,
+      "stoi_std": NaN
+    }
+  },
+  "chain-reverb": {
+    "label": "远场录音：混响 → 白噪声 20 dB → MP3",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 1.2519,
+      "pesq_std": 0.0864,
+      "stoi_mean": 0.7637,
+      "stoi_std": 0.0666
+    },
+    "protected": {
+      "pesq_mean": 1.2377,
+      "pesq_std": 0.0771,
+      "stoi_mean": 0.7798,
+      "stoi_std": 0.0644
+    }
+  },
+  "griffinlim": {
+    "label": "梅尔谱 Griffin-Lim 重建",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 2.8211,
+      "pesq_std": 0.2614,
+      "stoi_mean": 0.9451,
+      "stoi_std": 0.0183
+    },
+    "protected": {
+      "pesq_mean": 2.8601,
+      "pesq_std": 0.2314,
+      "stoi_mean": 0.9482,
+      "stoi_std": 0.0172
+    }
+  },
+  "chain-strong": {
+    "label": "多重处理：谱门控 → Griffin-Lim 重建 → 低码率 MP3",
+    "kbps": null,
+    "clean": {
+      "pesq_mean": 2.1719,
+      "pesq_std": 0.2509,
+      "stoi_mean": 0.867,
+      "stoi_std": 0.0629
+    },
+    "protected": {
+      "pesq_mean": 2.1919,
+      "pesq_std": 0.238,
+      "stoi_mean": 0.885,
+      "stoi_std": 0.0604
+    }
+  }
+}

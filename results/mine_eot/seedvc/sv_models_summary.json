@@ -1,0 +1,222 @@
+{
+  "ecapa": {
+    "name": "SpeechBrain ECAPA-TDNN",
+    "threshold": 0.4244440793991089,
+    "eer": 0.007935026138909635,
+    "calibration": {
+      "n_positive": 520,
+      "n_negative": 53560,
+      "n_speakers": 104,
+      "calibrated_on": "data/vctk_16k/manifest.csv"
+    },
+    "purify": {
+      "none": {
+        "label": "无",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.1692,
+          "rejection_rate_ci95": [
+            0.1395,
+            0.2039
+          ],
+          "similarity_mean": 0.5311
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.5808,
+          "rejection_rate_ci95": [
+            0.5379,
+            0.6224
+          ],
+          "similarity_mean": 0.3987
+        }
+      },
+      "reverb": {
+        "label": "混响 0.3 s",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3654,
+          "rejection_rate_ci95": [
+            0.3251,
+            0.4076
+          ],
+          "similarity_mean": 0.4618
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.7442,
+          "rejection_rate_ci95": [
+            0.705,
+            0.7798
+          ],
+          "similarity_mean": 0.3525
+        }
+      }
+    }
+  },
+  "xvect": {
+    "name": "SpeechBrain x-vector",
+    "threshold": 0.9486324787139893,
+    "eer": 0.075,
+    "calibration": {
+      "n_positive": 520,
+      "n_negative": 53560,
+      "n_speakers": 104,
+      "calibrated_on": "data/vctk_16k/manifest.csv"
+    },
+    "purify": {
+      "none": {
+        "label": "无",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3615,
+          "rejection_rate_ci95": [
+            0.3214,
+            0.4037
+          ],
+          "similarity_mean": 0.9526
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.6519,
+          "rejection_rate_ci95": [
+            0.61,
+            0.6916
+          ],
+          "similarity_mean": 0.9444
+        }
+      },
+      "reverb": {
+        "label": "混响 0.3 s",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8038,
+          "rejection_rate_ci95": [
+            0.7675,
+            0.8357
+          ],
+          "similarity_mean": 0.9385
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9,
+          "rejection_rate_ci95": [
+            0.8712,
+            0.9229
+          ],
+          "similarity_mean": 0.9321
+        }
+      }
+    }
+  },
+  "wavlm": {
+    "name": "WavLM-base-plus-sv",
+    "threshold": 0.8911691904067993,
+    "eer": 0.075,
+    "calibration": {
+      "n_positive": 520,
+      "n_negative": 53560,
+      "n_speakers": 104,
+      "calibrated_on": "data/vctk_16k/manifest.csv"
+    },
+    "purify": {
+      "none": {
+        "label": "无",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5481,
+          "rejection_rate_ci95": [
+            0.5051,
+            0.5903
+          ],
+          "similarity_mean": 0.8707
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.7442,
+          "rejection_rate_ci95": [
+            0.705,
+            0.7798
+          ],
+          "similarity_mean": 0.8315
+        }
+      },
+      "reverb": {
+        "label": "混响 0.3 s",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6423,
+          "rejection_rate_ci95": [
+            0.6002,
+            0.6823
+          ],
+          "similarity_mean": 0.8523
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.7635,
+          "rejection_rate_ci95": [
+            0.7251,
+            0.798
+          ],
+          "similarity_mean": 0.8285
+        }
+      }
+    }
+  },
+  "campp": {
+    "name": "CAMPPlus (Seed-VC 的音色编码器)",
+    "threshold": 0.6137213110923767,
+    "eer": 0.03461538461538462,
+    "calibration": {
+      "n_positive": 520,
+      "n_negative": 53560,
+      "n_speakers": 104,
+      "calibrated_on": "data/vctk_16k/manifest.csv"
+    },
+    "purify": {
+      "none": {
+        "label": "无",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.1212,
+          "rejection_rate_ci95": [
+            0.0959,
+            0.152
+          ],
+          "similarity_mean": 0.7113
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.5981,
+          "rejection_rate_ci95": [
+            0.5554,
+            0.6393
+          ],
+          "similarity_mean": 0.5855
+        }
+      },
+      "reverb": {
+        "label": "混响 0.3 s",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8077,
+          "rejection_rate_ci95": [
+            0.7716,
+            0.8393
+          ],
+          "similarity_mean": 0.5268
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9692,
+          "rejection_rate_ci95": [
+            0.9506,
+            0.981
+          ],
+          "similarity_mean": 0.4498
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "run": "results/mine_eot",
+  "against": "results/official_80",
+  "test": "exact McNemar on paired outcomes",
+  "results": {
+    "none": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 504,
+        "rejected_second": 167,
+        "only_first": 339,
+        "only_second": 2,
+        "p": 2.603510967205157e-98
+      },
+      "vs_other_run": {
+        "n": 520,
+        "rejected_first": 511,
+        "rejected_second": 504,
+        "only_first": 11,
+        "only_second": 4,
+        "p": 0.11846923828124999
+      }
+    },
+    "reverb": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 484,
+        "rejected_second": 278,
+        "only_first": 211,
+        "only_second": 5,
+        "p": 7.272865330958127e-56
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 504,
+        "rejected_second": 484,
+        "only_first": 23,
+        "only_second": 3,
+        "p": 8.797645568847656e-05
+      },
+      "vs_other_run": {
+        "n": 520,
+        "rejected_first": 449,
+        "rejected_second": 484,
+        "only_first": 9,
+        "only_second": 44,
+        "p": 1.220851017613711e-06
+      }
+    },
+    "chain-reverb": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 486,
+        "rejected_second": 349,
+        "only_first": 141,
+        "only_second": 4,
+        "p": 8.14970344632138e-37
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 504,
+        "rejected_second": 486,
+        "only_first": 24,
+        "only_second": 6,
+        "p": 0.0014309063553810122
+      },
+      "vs_other_run": {
+        "n": 520,
+        "rejected_first": 471,
+        "rejected_second": 486,
+        "only_first": 9,
+        "only_second": 24,
+        "p": 0.013530986849218607
+      }
+    },
+    "opus-9k": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 481,
+        "rejected_second": 328,
+        "only_first": 153,
+        "only_second": 0,
+        "p": 1.7516230804060213e-46
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 504,
+        "rejected_second": 481,
+        "only_first": 26,
+        "only_second": 3,
+        "p": 1.5236437320709229e-05
+      },
+      "vs_other_run": {
+        "n": 520,
+        "rejected_first": 466,
+        "rejected_second": 481,
+        "only_first": 7,
+        "only_second": 22,
+        "p": 0.008130058646202087
+      }
+    },
+    "mp3-64k": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 507,
+        "rejected_second": 163,
+        "only_first": 344,
+        "only_second": 0,
+        "p": 5.5809931214954833e-104
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 504,
+        "rejected_second": 507,
+        "only_first": 3,
+        "only_second": 6,
+        "p": 0.5078125
+      },
+      "vs_other_run": {
+        "n": 520,
+        "rejected_first": 508,
+        "rejected_second": 507,
+        "only_first": 5,
+        "only_second": 4,
+        "p": 1.0
+      }
+    },
+    "quant8": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 508,
+        "rejected_second": 213,
+        "only_first": 295,
+        "only_second": 0,
+        "p": 3.141819817790545e-89
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 504,
+        "rejected_second": 508,
+        "only_first": 4,
+        "only_second": 8,
+        "p": 0.3876953125
+      },
+      "vs_other_run": {
+        "n": 520,
+        "rejected_first": 505,
+        "rejected_second": 508,
+        "only_first": 6,
+        "only_second": 9,
+        "p": 0.6072387695312499
+      }
+    },
+    "resample8k": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 501,
+        "rejected_second": 307,
+        "only_first": 195,
+        "only_second": 1,
+        "p": 3.922988831163664e-57
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 504,
+        "rejected_second": 501,
+        "only_first": 11,
+        "only_second": 8,
+        "p": 0.6476058959960938
+      },
+      "vs_other_run": {
+        "n": 520,
+        "rejected_first": 506,
+        "rejected_second": 501,
+        "only_first": 11,
+        "only_second": 6,
+        "p": 0.332305908203125
+      }
+    },
+    "bp300-3400": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 499,
+        "rejected_second": 445,
+        "only_first": 55,
+        "only_second": 1,
+        "p": 1.582067810090848e-15
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 504,
+        "rejected_second": 499,
+        "only_first": 16,
+        "only_second": 11,
+        "p": 0.44206833839416504
+      },
+      "vs_other_run": {
+        "n": 520,
+        "rejected_first": 496,
+        "rejected_second": 499,
+        "only_first": 3,
+        "only_second": 6,
+        "p": 0.5078125
+      }
+    },
+    "pn20db": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 506,
+        "rejected_second": 171,
+        "only_first": 335,
+        "only_second": 0,
+        "p": 2.8574684782056875e-101
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 504,
+        "rejected_second": 506,
+        "only_first": 5,
+        "only_second": 7,
+        "p": 0.7744140625
+      },
+      "vs_other_run": {
+        "n": 520,
+        "rejected_first": 502,
+        "rejected_second": 506,
+        "only_first": 7,
+        "only_second": 11,
+        "p": 0.480682373046875
+      }
+    },
+    "babble10db": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 490,
+        "rejected_second": 199,
+        "only_first": 292,
+        "only_second": 1,
+        "p": 3.694780105721681e-86
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 504,
+        "rejected_second": 490,
+        "only_first": 20,
+        "only_second": 6,
+        "p": 0.009355306625366211
+      },
+      "vs_other_run": {
+        "n": 520,
+        "rejected_first": 486,
+        "rejected_second": 490,
+        "only_first": 11,
+        "only_second": 15,
+        "p": 0.557197093963623
+      }
+    }
+  }
+}

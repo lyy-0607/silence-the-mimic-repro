@@ -1,0 +1,66 @@
+{
+  "n_clips": 104,
+  "min_seconds": 4.5,
+  "results": {
+    "original": {
+      "encoder_cosine": 0.7395,
+      "pesq_wb": 2.8781,
+      "stoi": 0.9411,
+      "snr_db": 10.255,
+      "n": 104,
+      "pesq_median": 2.9147,
+      "encoder_cosine_median": 0.7399,
+      "pesq_below_2": 1
+    },
+    "quiet": {
+      "encoder_cosine": 0.779,
+      "pesq_wb": 1.6521,
+      "stoi": 0.9314,
+      "snr_db": -6.2762,
+      "n": 104,
+      "pesq_median": 1.6248,
+      "encoder_cosine_median": 0.7863,
+      "pesq_below_2": 87
+    },
+    "quiet_normalized": {
+      "encoder_cosine": 0.7395,
+      "pesq_wb": 2.8792,
+      "stoi": 0.9411,
+      "snr_db": 10.2523,
+      "n": 104,
+      "pesq_median": 2.9347,
+      "encoder_cosine_median": 0.7399,
+      "pesq_below_2": 1
+    },
+    "short2.5": {
+      "encoder_cosine": 0.7106,
+      "pesq_wb": 2.7979,
+      "stoi": 0.9414,
+      "snr_db": 10.5158,
+      "n": 104,
+      "pesq_median": 2.8634,
+      "encoder_cosine_median": 0.7092,
+      "pesq_below_2": 5
+    },
+    "short1.5": {
+      "encoder_cosine": 0.7281,
+      "pesq_wb": 2.6699,
+      "stoi": 0.9399,
+      "snr_db": 10.1754,
+      "n": 104,
+      "pesq_median": 2.7314,
+      "encoder_cosine_median": 0.7262,
+      "pesq_below_2": 13
+    },
+    "bandpass": {
+      "encoder_cosine": 0.7836,
+      "pesq_wb": 3.3238,
+      "stoi": 0.9188,
+      "snr_db": 10.1166,
+      "n": 104,
+      "pesq_median": 3.3403,
+      "encoder_cosine_median": 0.7798,
+      "pesq_below_2": 0
+    }
+  }
+}

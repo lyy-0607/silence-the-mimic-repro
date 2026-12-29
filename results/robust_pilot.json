@@ -1,0 +1,53 @@
+{
+  "n_clips": 16,
+  "utterances": [
+    "p294_train-00_0000000",
+    "p294_train-00_0000002",
+    "p303_train-00_0000846",
+    "p303_train-00_0000848",
+    "p246_train-00_0001550",
+    "p246_train-00_0001552",
+    "p238_train-00_0002266",
+    "p238_train-00_0002268",
+    "p318_train-00_0003174",
+    "p318_train-00_0003176",
+    "p231_train-00_0004018",
+    "p231_train-00_0004020",
+    "p280_train-00_0004930",
+    "p280_train-00_0004931",
+    "p302_train-00_0005340",
+    "p302_train-00_0005342"
+  ],
+  "baseline_run": "results/official_80",
+  "seed": 42,
+  "results": {
+    "original": {
+      "label": "原方法 (80 步)",
+      "seconds": null,
+      "none": 0.255,
+      "reverb": 0.0808,
+      "chain-reverb": 0.0774
+    },
+    "reverb_only": {
+      "label": "只针对随机混响优化",
+      "seconds": 7.068,
+      "none": 0.1703,
+      "reverb": 0.1339,
+      "chain-reverb": 0.1045
+    },
+    "clean_plus_reverb": {
+      "label": "每一步：干净波形 + 随机混响波形",
+      "seconds": 6.654,
+      "none": 0.244,
+      "reverb": 0.1316,
+      "chain-reverb": 0.1067
+    },
+    "known_room": {
+      "label": "白盒参照：每一步都用评测时的那一个混响",
+      "seconds": 6.434,
+      "none": 0.0857,
+      "reverb": 0.2554,
+      "chain-reverb": 0.0651
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"utt_id": "p253_train-09_0073946", "speaker": "p253", "target_speaker": "p345", "seconds": 7.574, "protect_seconds": 3.5509, "freevc_cos_clean_protected": 0.76683, "freevc_to_self_after": 0.73614, "freevc_to_target_before": 0.66607, "freevc_to_target_after": 0.96821, "snr_db": 10.875, "peak": 0.36399}

@@ -1,0 +1,49 @@
+speaker,utt_id,wav,seconds,shard,key,role,gender,accent,region,age,text
+p294,p294_train-00_0000000,wavs/p294/p294_train-00_0000000.wav,2.53,train-00,0000000,test,F,American,San Francisco,33,Please call Stella.
+p294,p294_train-00_0000002,wavs/p294/p294_train-00_0000002.wav,4.03,train-00,0000002,test,F,American,San Francisco,33,Ask her to bring these things with her from the store.
+p294,p294_train-00_0000004,wavs/p294/p294_train-00_0000004.wav,7.48,train-00,0000004,test,F,American,San Francisco,33,"Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob."
+p294,p294_train-00_0000014,wavs/p294/p294_train-00_0000014.wav,8.67,train-00,0000014,bank,F,American,San Francisco,33,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon."
+p303,p303_train-00_0000846,wavs/p303/p303_train-00_0000846.wav,3.76,train-00,0000846,test,F,Canadian,Toronto,24,Please call Stella.
+p303,p303_train-00_0000848,wavs/p303/p303_train-00_0000848.wav,4.35,train-00,0000848,test,F,Canadian,Toronto,24,Ask her to bring these things with her from the store.
+p303,p303_train-00_0000850,wavs/p303/p303_train-00_0000850.wav,7.83,train-00,0000850,test,F,Canadian,Toronto,24,"Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob."
+p303,p303_train-00_0000860,wavs/p303/p303_train-00_0000860.wav,9.51,train-00,0000860,bank,F,Canadian,Toronto,24,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon."
+p246,p246_train-00_0001550,wavs/p246/p246_train-00_0001550.wav,2.48,train-00,0001550,test,M,Scottish,Selkirk,22,Please call Stella.
+p246,p246_train-00_0001552,wavs/p246/p246_train-00_0001552.wav,3.99,train-00,0001552,test,M,Scottish,Selkirk,22,Ask her to bring these things with her from the store.
+p246,p246_train-00_0001554,wavs/p246/p246_train-00_0001554.wav,8.43,train-00,0001554,test,M,Scottish,Selkirk,22,"Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob."
+p246,p246_train-00_0001564,wavs/p246/p246_train-00_0001564.wav,8.50,train-00,0001564,bank,M,Scottish,Selkirk,22,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon."
+p238,p238_train-00_0002266,wavs/p238/p238_train-00_0002266.wav,3.12,train-00,0002266,test,F,NorthernIrish,Belfast,22,Please call Stella.
+p238,p238_train-00_0002268,wavs/p238/p238_train-00_0002268.wav,4.47,train-00,0002268,test,F,NorthernIrish,Belfast,22,Ask her to bring these things with her from the store.
+p238,p238_train-00_0002270,wavs/p238/p238_train-00_0002270.wav,8.32,train-00,0002270,test,F,NorthernIrish,Belfast,22,"Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob."
+p238,p238_train-00_0002280,wavs/p238/p238_train-00_0002280.wav,9.56,train-00,0002280,bank,F,NorthernIrish,Belfast,22,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon."
+p318,p318_train-00_0003174,wavs/p318/p318_train-00_0003174.wav,2.35,train-00,0003174,test,F,American,Napa,32,Please call Stella.
+p318,p318_train-00_0003176,wavs/p318/p318_train-00_0003176.wav,4.35,train-00,0003176,test,F,American,Napa,32,Ask her to bring these things with her from the store.
+p318,p318_train-00_0003178,wavs/p318/p318_train-00_0003178.wav,6.71,train-00,0003178,test,F,American,Napa,32,"She can scoop these things into three red bags, and we can go meet her Wednesday at the train station."
+p318,p318_train-00_0003184,wavs/p318/p318_train-00_0003184.wav,7.88,train-00,0003184,bank,F,American,Napa,32,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon."
+p231,p231_train-00_0004018,wavs/p231/p231_train-00_0004018.wav,2.03,train-00,0004018,test,F,English,Southern England,23,Please call Stella.
+p231,p231_train-00_0004020,wavs/p231/p231_train-00_0004020.wav,3.25,train-00,0004020,test,F,English,Southern England,23,Ask her to bring these things with her from the store.
+p231,p231_train-00_0004022,wavs/p231/p231_train-00_0004022.wav,5.76,train-00,0004022,test,F,English,Southern England,23,"Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob."
+p231,p231_train-00_0004032,wavs/p231/p231_train-00_0004032.wav,6.44,train-00,0004032,bank,F,English,Southern England,23,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon."
+p280,p280_train-00_0004930,wavs/p280/p280_train-00_0004930.wav,2.30,train-00,0004930,test,F,Unknown,France,25,Please call Stella.
+p280,p280_train-00_0004931,wavs/p280/p280_train-00_0004931.wav,3.97,train-00,0004931,test,F,Unknown,France,25,Ask her to bring these things with her from the store.
+p280,p280_train-00_0004932,wavs/p280/p280_train-00_0004932.wav,7.08,train-00,0004932,test,F,Unknown,France,25,"Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob."
+p280,p280_train-00_0004937,wavs/p280/p280_train-00_0004937.wav,7.37,train-00,0004937,bank,F,Unknown,France,25,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon."
+p302,p302_train-00_0005340,wavs/p302/p302_train-00_0005340.wav,2.48,train-00,0005340,test,M,Canadian,Montreal,20,Please call Stella.
+p302,p302_train-00_0005342,wavs/p302/p302_train-00_0005342.wav,3.57,train-00,0005342,test,M,Canadian,Montreal,20,Ask her to bring these things with her from the store.
+p302,p302_train-00_0005344,wavs/p302/p302_train-00_0005344.wav,6.17,train-00,0005344,test,M,Canadian,Montreal,20,"Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob."
+p302,p302_train-00_0005354,wavs/p302/p302_train-00_0005354.wav,7.41,train-00,0005354,bank,M,Canadian,Montreal,20,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon."
+p272,p272_train-00_0005962,wavs/p272/p272_train-00_0005962.wav,4.04,train-00,0005962,test,M,Scottish,Edinburgh,23,Ask her to bring these things with her from the store.
+p272,p272_train-00_0005964,wavs/p272/p272_train-00_0005964.wav,7.33,train-00,0005964,test,M,Scottish,Edinburgh,23,"Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob."
+p272,p272_train-00_0005966,wavs/p272/p272_train-00_0005966.wav,4.61,train-00,0005966,test,M,Scottish,Edinburgh,23,We also need a small plastic snake and a big toy frog for the kids.
+p272,p272_train-00_0005974,wavs/p272/p272_train-00_0005974.wav,7.04,train-00,0005974,bank,M,Scottish,Edinburgh,23,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon."
+p275,p275_train-00_0006786,wavs/p275/p275_train-00_0006786.wav,3.45,train-00,0006786,test,M,Scottish,Midlothian,23,Ask her to bring these things with her from the store.
+p275,p275_train-00_0006788,wavs/p275/p275_train-00_0006788.wav,7.14,train-00,0006788,test,M,Scottish,Midlothian,23,"Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob."
+p275,p275_train-00_0006790,wavs/p275/p275_train-00_0006790.wav,4.52,train-00,0006790,test,M,Scottish,Midlothian,23,We also need a small plastic snake and a big toy frog for the kids.
+p275,p275_train-00_0006796,wavs/p275/p275_train-00_0006796.wav,6.93,train-00,0006796,bank,M,Scottish,Midlothian,23,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon."
+p252,p252_train-01_0007616,wavs/p252/p252_train-01_0007616.wav,2.93,train-01,0007616,test,M,Scottish,Edinburgh,22,Please call Stella.
+p252,p252_train-01_0007618,wavs/p252/p252_train-01_0007618.wav,4.31,train-01,0007618,test,M,Scottish,Edinburgh,22,Ask her to bring these things with her from the store.
+p252,p252_train-01_0007620,wavs/p252/p252_train-01_0007620.wav,7.66,train-01,0007620,test,M,Scottish,Edinburgh,22,"Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob."
+p252,p252_train-01_0007630,wavs/p252/p252_train-01_0007630.wav,7.34,train-01,0007630,bank,M,Scottish,Edinburgh,22,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon."
+p261,p261_train-01_0008406,wavs/p261/p261_train-01_0008406.wav,2.31,train-01,0008406,test,F,NorthernIrish,Belfast,26,Please call Stella.
+p261,p261_train-01_0008408,wavs/p261/p261_train-01_0008408.wav,3.97,train-01,0008408,test,F,NorthernIrish,Belfast,26,Ask her to bring these things with her from the store.
+p261,p261_train-01_0008410,wavs/p261/p261_train-01_0008410.wav,7.53,train-01,0008410,test,F,NorthernIrish,Belfast,26,"Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob."
+p261,p261_train-01_0008420,wavs/p261/p261_train-01_0008420.wav,7.42,train-01,0008420,bank,F,NorthernIrish,Belfast,26,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon."

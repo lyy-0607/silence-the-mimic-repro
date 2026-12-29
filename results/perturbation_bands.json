@@ -1,0 +1,303 @@
+{
+  "n_clips": 520,
+  "bands_hz": [
+    0,
+    250,
+    500,
+    1000,
+    2000,
+    4000,
+    6000,
+    8000
+  ],
+  "runs": {
+    "official_80": {
+      "n_clips": 520,
+      "band_power": [
+        0.3024,
+        0.3129,
+        0.2562,
+        0.0831,
+        0.0274,
+        0.0124,
+        0.0055
+      ],
+      "band_signal": [
+        0.3168,
+        0.3184,
+        0.243,
+        0.0763,
+        0.025,
+        0.0139,
+        0.0067
+      ],
+      "band_level_db": [
+        -10.47,
+        -10.43,
+        -9.98,
+        -9.99,
+        -10.02,
+        -10.71,
+        -11.38
+      ],
+      "time_roughness": 0.05323,
+      "freq_roughness": 0.03089,
+      "signal_time_roughness": 0.26719,
+      "signal_freq_roughness": 0.11236,
+      "coherence_1": 0.54259,
+      "coherence_5": 0.34064,
+      "coherence_20": 0.11846,
+      "delta_std": 0.11067,
+      "paired_against_baseline": {
+        "time_roughness": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "freq_roughness": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "signal_time_roughness": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "signal_freq_roughness": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "coherence_1": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "coherence_5": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "coherence_20": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "delta_std": {
+          "median_difference": 0.0,
+          "p": 1.0
+        }
+      }
+    },
+    "mine_eot": {
+      "n_clips": 520,
+      "band_power": [
+        0.2979,
+        0.3072,
+        0.2549,
+        0.0879,
+        0.0316,
+        0.0143,
+        0.0063
+      ],
+      "band_signal": [
+        0.3168,
+        0.3184,
+        0.243,
+        0.0763,
+        0.025,
+        0.0139,
+        0.0067
+      ],
+      "band_level_db": [
+        -10.34,
+        -10.3,
+        -9.78,
+        -9.41,
+        -9.14,
+        -9.66,
+        -10.42
+      ],
+      "time_roughness": 0.05752,
+      "freq_roughness": 0.03175,
+      "signal_time_roughness": 0.26719,
+      "signal_freq_roughness": 0.11236,
+      "coherence_1": 0.57251,
+      "coherence_5": 0.33371,
+      "coherence_20": 0.11054,
+      "delta_std": 0.12141,
+      "paired_against_baseline": {
+        "time_roughness": {
+          "median_difference": 0.0044,
+          "p": 8.219623611853013e-84
+        },
+        "freq_roughness": {
+          "median_difference": 0.00081,
+          "p": 7.24143937149727e-46
+        },
+        "signal_time_roughness": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "signal_freq_roughness": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "coherence_1": {
+          "median_difference": 0.0301,
+          "p": 1.1983706379204257e-82
+        },
+        "coherence_5": {
+          "median_difference": -0.00812,
+          "p": 4.88512210241871e-11
+        },
+        "coherence_20": {
+          "median_difference": -0.00774,
+          "p": 9.596996641303846e-14
+        },
+        "delta_std": {
+          "median_difference": 0.01066,
+          "p": 7.020298942536452e-87
+        }
+      }
+    },
+    "mine_multi": {
+      "n_clips": 520,
+      "band_power": [
+        0.2871,
+        0.3044,
+        0.2598,
+        0.0927,
+        0.0335,
+        0.0152,
+        0.0072
+      ],
+      "band_signal": [
+        0.3168,
+        0.3184,
+        0.243,
+        0.0763,
+        0.025,
+        0.0139,
+        0.0067
+      ],
+      "band_level_db": [
+        -10.8,
+        -10.65,
+        -10.0,
+        -9.45,
+        -9.15,
+        -9.59,
+        -10.05
+      ],
+      "time_roughness": 0.09143,
+      "freq_roughness": 0.04947,
+      "signal_time_roughness": 0.26719,
+      "signal_freq_roughness": 0.11236,
+      "coherence_1": 0.45377,
+      "coherence_5": 0.19117,
+      "coherence_20": 0.0418,
+      "delta_std": 0.14192,
+      "paired_against_baseline": {
+        "time_roughness": {
+          "median_difference": 0.03826,
+          "p": 6.859900699242825e-87
+        },
+        "freq_roughness": {
+          "median_difference": 0.01863,
+          "p": 6.859900699242825e-87
+        },
+        "signal_time_roughness": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "signal_freq_roughness": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "coherence_1": {
+          "median_difference": -0.08695,
+          "p": 6.899654255418455e-87
+        },
+        "coherence_5": {
+          "median_difference": -0.14511,
+          "p": 6.859900699242825e-87
+        },
+        "coherence_20": {
+          "median_difference": -0.0752,
+          "p": 6.899654255418455e-87
+        },
+        "delta_std": {
+          "median_difference": 0.03076,
+          "p": 6.859900699242825e-87
+        }
+      }
+    },
+    "mine_both": {
+      "n_clips": 520,
+      "band_power": [
+        0.2797,
+        0.3035,
+        0.262,
+        0.0937,
+        0.0355,
+        0.0172,
+        0.0084
+      ],
+      "band_signal": [
+        0.3168,
+        0.3184,
+        0.243,
+        0.0763,
+        0.025,
+        0.0139,
+        0.0067
+      ],
+      "band_level_db": [
+        -10.73,
+        -10.46,
+        -9.76,
+        -9.16,
+        -8.66,
+        -8.78,
+        -9.08
+      ],
+      "time_roughness": 0.09628,
+      "freq_roughness": 0.05259,
+      "signal_time_roughness": 0.26719,
+      "signal_freq_roughness": 0.11236,
+      "coherence_1": 0.46855,
+      "coherence_5": 0.17084,
+      "coherence_20": 0.04046,
+      "delta_std": 0.15188,
+      "paired_against_baseline": {
+        "time_roughness": {
+          "median_difference": 0.04323,
+          "p": 6.859900699242825e-87
+        },
+        "freq_roughness": {
+          "median_difference": 0.02179,
+          "p": 6.859900699242825e-87
+        },
+        "signal_time_roughness": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "signal_freq_roughness": {
+          "median_difference": 0.0,
+          "p": 1.0
+        },
+        "coherence_1": {
+          "median_difference": -0.07359,
+          "p": 1.0218492036179536e-86
+        },
+        "coherence_5": {
+          "median_difference": -0.16798,
+          "p": 6.859900699242825e-87
+        },
+        "coherence_20": {
+          "median_difference": -0.07701,
+          "p": 7.352404463432901e-87
+        },
+        "delta_std": {
+          "median_difference": 0.04126,
+          "p": 6.859900699242825e-87
+        }
+      }
+    }
+  }
+}

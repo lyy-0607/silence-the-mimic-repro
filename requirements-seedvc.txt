@@ -1,0 +1,33 @@
+# Seed-VC (第二个克隆模型) 的独立环境。它要求 numpy<2，不能和主环境装在一起，所以单独放在 .venv_seedvc 里。
+# 用法：python scripts/setup_seedvc.py    (新建 .venv_seedvc，并按本清单安装；国内会自动换镜像)
+#
+# torch 的 CUDA 版本从 PyTorch 的索引取，命令行由 setup_seedvc.py 传入；没有显卡的机器装到的是 CPU 版，能跑但很慢。
+# 用 2.5.1 而不是更新的版本：Seed-VC 的代码早于 torch 2.6，2.6 起 torch.load 默认 weights_only=True，它的权重读不进来。
+torch==2.5.1
+torchaudio==2.5.1
+
+# Seed-VC 声明的依赖里，离线语音转换真正用到的
+numpy==1.26.4
+scipy==1.17.1
+librosa==0.11.0
+soundfile==0.14.0
+pydub==0.25.1
+huggingface_hub==0.36.2
+einops==0.8.2
+munch==4.0.0
+transformers==4.49.0
+PyYAML==6.0.5
+matplotlib==3.11.2
+tqdm==4.70.2
+
+# Seed-VC 没有声明、但导入时会用到的 (随包附带的 audiotools / audiocodec 需要；缺任何一个都会 ModuleNotFoundError)
+julius==0.2.8
+rich==15.0.0
+flatten-dict==0.6.0
+pyloudnorm==0.2.0
+ffmpy==1.0.0
+importlib_resources==7.1.0
+randomname==0.2.1
+pystoi==0.4.1
+tensorboard==2.22.0
+argbind==0.3.9

@@ -1,0 +1,73 @@
+{
+  "run": "results/official_80",
+  "against": null,
+  "seedvc": true,
+  "model": "ecapa",
+  "test": "exact McNemar on paired outcomes",
+  "results": {
+    "babble10db": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 512,
+        "rejected_second": 505,
+        "only_first": 10,
+        "only_second": 3,
+        "p": 0.09228515625
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 216,
+        "rejected_second": 512,
+        "only_first": 0,
+        "only_second": 296,
+        "p": 1.5709099088952725e-89
+      }
+    },
+    "none": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 216,
+        "rejected_second": 94,
+        "only_first": 133,
+        "only_second": 11,
+        "p": 9.127422353142675e-28
+      }
+    },
+    "opus-9k": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 520,
+        "rejected_second": 511,
+        "only_first": 9,
+        "only_second": 0,
+        "p": 0.00390625
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 216,
+        "rejected_second": 520,
+        "only_first": 0,
+        "only_second": 304,
+        "p": 6.136366831622158e-92
+      }
+    },
+    "reverb": {
+      "protected_vs_clean": {
+        "n": 520,
+        "rejected_first": 331,
+        "rejected_second": 190,
+        "only_first": 153,
+        "only_second": 12,
+        "p": 2.615840319617058e-32
+      },
+      "vs_no_processing": {
+        "n": 520,
+        "rejected_first": 216,
+        "rejected_second": 331,
+        "only_first": 19,
+        "only_second": 134,
+        "p": 1.684438433071452e-22
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"utt_id": "p265_train-02_0017364", "speaker": "p265", "target_speaker": "p227", "seconds": 4.625, "protect_seconds": 3.5544, "freevc_cos_clean_protected": 0.71215, "freevc_to_self_after": 0.7181, "freevc_to_target_before": 0.60819, "freevc_to_target_after": 0.963, "snr_db": 10.464, "peak": 0.39897}

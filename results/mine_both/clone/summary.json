@@ -1,0 +1,298 @@
+{
+  "run": "results/mine_both",
+  "sv_threshold": 0.42444,
+  "source_rule": "next speaker's first test utterance",
+  "purify": "none,reverb,chain-reverb,opus-9k,mp3-64k,quant8,resample8k,bp300-3400,pn20db,babble10db",
+  "purifiers": [
+    "reverb",
+    "chain-reverb",
+    "opus-9k",
+    "mp3-64k",
+    "quant8",
+    "resample8k",
+    "bp300-3400",
+    "pn20db",
+    "babble10db"
+  ],
+  "seed": null,
+  "none": {
+    "clean": {
+      "n": 520,
+      "rejection_rate": 0.3115,
+      "rejection_rate_ci95": [
+        0.2732,
+        0.3526
+      ],
+      "sv_victim_mean": 0.4838,
+      "sv_target_mean": 0.0723,
+      "sv_source_mean": 0.1849,
+      "freevc_victim_mean": 0.8274,
+      "freevc_target_mean": 0.6199
+    },
+    "protected": {
+      "n": 520,
+      "rejection_rate": 0.8923,
+      "rejection_rate_ci95": [
+        0.8627,
+        0.9161
+      ],
+      "sv_victim_mean": 0.2648,
+      "sv_target_mean": 0.1554,
+      "sv_source_mean": 0.2092,
+      "freevc_victim_mean": 0.7707,
+      "freevc_target_mean": 0.6916
+    }
+  },
+  "reverb": {
+    "clean": {
+      "n": 520,
+      "rejection_rate": 0.5308,
+      "rejection_rate_ci95": [
+        0.4878,
+        0.5733
+      ],
+      "sv_victim_mean": 0.4184,
+      "sv_target_mean": 0.073,
+      "sv_source_mean": 0.1958,
+      "freevc_victim_mean": 0.802,
+      "freevc_target_mean": 0.6274
+    },
+    "protected": {
+      "n": 520,
+      "rejection_rate": 0.8673,
+      "rejection_rate_ci95": [
+        0.8354,
+        0.8938
+      ],
+      "sv_victim_mean": 0.2851,
+      "sv_target_mean": 0.1186,
+      "sv_source_mean": 0.2093,
+      "freevc_victim_mean": 0.7668,
+      "freevc_target_mean": 0.6658
+    }
+  },
+  "chain-reverb": {
+    "clean": {
+      "n": 520,
+      "rejection_rate": 0.6865,
+      "rejection_rate_ci95": [
+        0.6454,
+        0.7249
+      ],
+      "sv_victim_mean": 0.3641,
+      "sv_target_mean": 0.0766,
+      "sv_source_mean": 0.1936,
+      "freevc_victim_mean": 0.7877,
+      "freevc_target_mean": 0.6291
+    },
+    "protected": {
+      "n": 520,
+      "rejection_rate": 0.9058,
+      "rejection_rate_ci95": [
+        0.8776,
+        0.928
+      ],
+      "sv_victim_mean": 0.2548,
+      "sv_target_mean": 0.105,
+      "sv_source_mean": 0.1973,
+      "freevc_victim_mean": 0.7574,
+      "freevc_target_mean": 0.6569
+    }
+  },
+  "opus-9k": {
+    "clean": {
+      "n": 520,
+      "rejection_rate": 0.6212,
+      "rejection_rate_ci95": [
+        0.5787,
+        0.6618
+      ],
+      "sv_victim_mean": 0.3771,
+      "sv_target_mean": 0.0788,
+      "sv_source_mean": 0.1926,
+      "freevc_victim_mean": 0.8005,
+      "freevc_target_mean": 0.6264
+    },
+    "protected": {
+      "n": 520,
+      "rejection_rate": 0.8808,
+      "rejection_rate_ci95": [
+        0.8501,
+        0.9059
+      ],
+      "sv_victim_mean": 0.2583,
+      "sv_target_mean": 0.112,
+      "sv_source_mean": 0.1975,
+      "freevc_victim_mean": 0.7694,
+      "freevc_target_mean": 0.6609
+    }
+  },
+  "mp3-64k": {
+    "clean": {
+      "n": 520,
+      "rejection_rate": 0.2923,
+      "rejection_rate_ci95": [
+        0.2549,
+        0.3328
+      ],
+      "sv_victim_mean": 0.4825,
+      "sv_target_mean": 0.0722,
+      "sv_source_mean": 0.1875,
+      "freevc_victim_mean": 0.8271,
+      "freevc_target_mean": 0.619
+    },
+    "protected": {
+      "n": 520,
+      "rejection_rate": 0.9,
+      "rejection_rate_ci95": [
+        0.8712,
+        0.9229
+      ],
+      "sv_victim_mean": 0.2608,
+      "sv_target_mean": 0.1556,
+      "sv_source_mean": 0.208,
+      "freevc_victim_mean": 0.7699,
+      "freevc_target_mean": 0.691
+    }
+  },
+  "quant8": {
+    "clean": {
+      "n": 520,
+      "rejection_rate": 0.4038,
+      "rejection_rate_ci95": [
+        0.3625,
+        0.4466
+      ],
+      "sv_victim_mean": 0.4547,
+      "sv_target_mean": 0.0683,
+      "sv_source_mean": 0.1841,
+      "freevc_victim_mean": 0.8174,
+      "freevc_target_mean": 0.6203
+    },
+    "protected": {
+      "n": 520,
+      "rejection_rate": 0.9096,
+      "rejection_rate_ci95": [
+        0.8819,
+        0.9313
+      ],
+      "sv_victim_mean": 0.2475,
+      "sv_target_mean": 0.1445,
+      "sv_source_mean": 0.1961,
+      "freevc_victim_mean": 0.761,
+      "freevc_target_mean": 0.6871
+    }
+  },
+  "resample8k": {
+    "clean": {
+      "n": 520,
+      "rejection_rate": 0.5846,
+      "rejection_rate_ci95": [
+        0.5418,
+        0.6262
+      ],
+      "sv_victim_mean": 0.3848,
+      "sv_target_mean": 0.0803,
+      "sv_source_mean": 0.1913,
+      "freevc_victim_mean": 0.8018,
+      "freevc_target_mean": 0.6268
+    },
+    "protected": {
+      "n": 520,
+      "rejection_rate": 0.925,
+      "rejection_rate_ci95": [
+        0.8991,
+        0.9447
+      ],
+      "sv_victim_mean": 0.2266,
+      "sv_target_mean": 0.1315,
+      "sv_source_mean": 0.2024,
+      "freevc_victim_mean": 0.7584,
+      "freevc_target_mean": 0.6743
+    }
+  },
+  "bp300-3400": {
+    "clean": {
+      "n": 520,
+      "rejection_rate": 0.8558,
+      "rejection_rate_ci95": [
+        0.823,
+        0.8834
+      ],
+      "sv_victim_mean": 0.2917,
+      "sv_target_mean": 0.0746,
+      "sv_source_mean": 0.1831,
+      "freevc_victim_mean": 0.7614,
+      "freevc_target_mean": 0.6336
+    },
+    "protected": {
+      "n": 520,
+      "rejection_rate": 0.9692,
+      "rejection_rate_ci95": [
+        0.9506,
+        0.981
+      ],
+      "sv_victim_mean": 0.2134,
+      "sv_target_mean": 0.0983,
+      "sv_source_mean": 0.1837,
+      "freevc_victim_mean": 0.7368,
+      "freevc_target_mean": 0.6497
+    }
+  },
+  "pn20db": {
+    "clean": {
+      "n": 520,
+      "rejection_rate": 0.3462,
+      "rejection_rate_ci95": [
+        0.3065,
+        0.388
+      ],
+      "sv_victim_mean": 0.4753,
+      "sv_target_mean": 0.0694,
+      "sv_source_mean": 0.1871,
+      "freevc_victim_mean": 0.8232,
+      "freevc_target_mean": 0.6208
+    },
+    "protected": {
+      "n": 520,
+      "rejection_rate": 0.8904,
+      "rejection_rate_ci95": [
+        0.8606,
+        0.9144
+      ],
+      "sv_victim_mean": 0.2633,
+      "sv_target_mean": 0.1471,
+      "sv_source_mean": 0.2052,
+      "freevc_victim_mean": 0.7685,
+      "freevc_target_mean": 0.6867
+    }
+  },
+  "babble10db": {
+    "clean": {
+      "n": 520,
+      "rejection_rate": 0.3904,
+      "rejection_rate_ci95": [
+        0.3494,
+        0.433
+      ],
+      "sv_victim_mean": 0.4529,
+      "sv_target_mean": 0.0708,
+      "sv_source_mean": 0.1918,
+      "freevc_victim_mean": 0.8172,
+      "freevc_target_mean": 0.6233
+    },
+    "protected": {
+      "n": 520,
+      "rejection_rate": 0.8788,
+      "rejection_rate_ci95": [
+        0.848,
+        0.9041
+      ],
+      "sv_victim_mean": 0.2701,
+      "sv_target_mean": 0.1265,
+      "sv_source_mean": 0.2083,
+      "freevc_victim_mean": 0.7697,
+      "freevc_target_mean": 0.6749
+    }
+  }
+}

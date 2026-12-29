@@ -1,0 +1,1 @@
+{"utt_id": "p232_train-05_0042770", "speaker": "p232", "target_speaker": "p336", "seconds": 2.111, "protect_seconds": 2.3785, "freevc_cos_clean_protected": 0.70338, "freevc_to_self_after": 0.79068, "freevc_to_target_before": 0.57435, "freevc_to_target_after": 0.91863, "snr_db": 10.338, "peak": 0.46573}

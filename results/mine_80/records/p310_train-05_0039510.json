@@ -1,0 +1,1 @@
+{"utt_id": "p310_train-05_0039510", "speaker": "p310", "target_speaker": "p285", "seconds": 8.91, "protect_seconds": 2.4194, "freevc_cos_clean_protected": 0.82155, "freevc_to_self_after": 0.81062, "freevc_to_target_before": 0.66558, "freevc_to_target_after": 0.93437, "snr_db": 10.673, "peak": 0.28647}

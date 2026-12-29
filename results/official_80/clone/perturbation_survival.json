@@ -1,0 +1,631 @@
+{
+  "n_clips": 208,
+  "placement": {
+    "seconds": 3.7087,
+    "audible_cells": 0.3514,
+    "perturb_power_audible": 0.7298,
+    "signal_power_audible": 0.9423,
+    "audible_at_upper": 0.0804,
+    "audible_at_lower": 0.1787,
+    "audible_delta_mean": -0.0174,
+    "audible_delta_positive": 0.4626,
+    "inaudible_raised_to_threshold": 0.1089,
+    "inaudible_pushed_to_floor": 0.0,
+    "perturb_band": [
+      0.3007,
+      0.2976,
+      0.2589,
+      0.0994,
+      0.0242,
+      0.013,
+      0.0061
+    ],
+    "signal_band": [
+      0.311,
+      0.3069,
+      0.2493,
+      0.0899,
+      0.0211,
+      0.0146,
+      0.0072
+    ],
+    "bands_hz": [
+      0,
+      250,
+      500,
+      1000,
+      2000,
+      4000,
+      6000,
+      8000
+    ]
+  },
+  "processing": {
+    "none": {
+      "label": "无",
+      "n": 208,
+      "lag_samples": 0,
+      "survival_all": 1.0,
+      "survival_audible": 1.0,
+      "survival_inaudible": 1.0,
+      "cos_waveform": 1.0,
+      "cos_stft": 1.0,
+      "projection": 1.0,
+      "extra_energy": 0.0,
+      "encoder_retention": 1.0,
+      "encoder_moved": 0.2683,
+      "closed_loop": {
+        "clean": 0.3135,
+        "protected": 0.9827,
+        "gain": 0.6692
+      }
+    },
+    "quant8": {
+      "label": "8-bit 量化",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 1.088,
+      "survival_audible": 1.0435,
+      "survival_inaudible": 1.2057,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.9677,
+      "cos_stft": 0.9658,
+      "projection": 1.0057,
+      "extra_energy": 0.0766,
+      "encoder_moved": 0.2542,
+      "encoder_retention": 0.9447,
+      "encoder_retention_median": 0.9478,
+      "closed_loop": {
+        "clean": 0.3962,
+        "protected": 0.9712,
+        "gain": 0.575
+      }
+    },
+    "resample8k": {
+      "label": "8 kHz 降/升采样",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 0.9796,
+      "survival_audible": 0.9751,
+      "survival_inaudible": 0.9903,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.9889,
+      "cos_stft": 0.9898,
+      "projection": 0.9797,
+      "extra_energy": 0.0194,
+      "encoder_moved": 0.1732,
+      "encoder_retention": 0.6475,
+      "encoder_retention_median": 0.6498,
+      "closed_loop": {
+        "clean": 0.5692,
+        "protected": 0.9731,
+        "gain": 0.4039
+      }
+    },
+    "freqfilter": {
+      "label": "搁架滤波 -30 dB",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 0.8738,
+      "survival_audible": 0.9122,
+      "survival_inaudible": 0.7727,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.8857,
+      "cos_stft": 0.8742,
+      "projection": 0.8119,
+      "extra_energy": 0.2066,
+      "encoder_moved": 0.0927,
+      "encoder_retention": 0.3477,
+      "encoder_retention_median": 0.3329,
+      "closed_loop": {
+        "clean": 0.9077,
+        "protected": 0.9788,
+        "gain": 0.0711
+      }
+    },
+    "griffinlim": {
+      "label": "梅尔谱 Griffin-Lim 重建",
+      "n": 208,
+      "lag_samples": 2.8125,
+      "survival_all": 8.0934,
+      "survival_audible": 9.691,
+      "survival_inaudible": 3.9162,
+      "perturb_power_audible_before": 0.7247,
+      "cos_waveform": 0.0708,
+      "cos_stft": 0.0709,
+      "projection": 0.1953,
+      "extra_energy": 8.0298,
+      "encoder_moved": 0.191,
+      "encoder_retention": 0.7125,
+      "encoder_retention_median": 0.7087,
+      "closed_loop": {
+        "clean": 0.3327,
+        "protected": 0.9269,
+        "gain": 0.5942
+      }
+    },
+    "mp3-64k": {
+      "label": "MP3 ~64 kbps",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 1.0075,
+      "survival_audible": 1.0053,
+      "survival_inaudible": 1.0143,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.9951,
+      "cos_stft": 0.9951,
+      "projection": 0.9988,
+      "extra_energy": 0.0099,
+      "encoder_moved": 0.2677,
+      "encoder_retention": 0.9979,
+      "encoder_retention_median": 0.9976,
+      "closed_loop": {
+        "clean": 0.3115,
+        "protected": 0.9769,
+        "gain": 0.6654
+      }
+    },
+    "mp3-32k": {
+      "label": "MP3 ~36 kbps",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 1.0625,
+      "survival_audible": 1.0504,
+      "survival_inaudible": 1.0999,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.9703,
+      "cos_stft": 0.9694,
+      "projection": 0.999,
+      "extra_energy": 0.0645,
+      "encoder_moved": 0.2604,
+      "encoder_retention": 0.9707,
+      "encoder_retention_median": 0.9723,
+      "closed_loop": {
+        "clean": 0.2981,
+        "protected": 0.975,
+        "gain": 0.6769
+      }
+    },
+    "ulaw8k": {
+      "label": "G.711 mu-law 8 kHz 电话编码",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 0.993,
+      "survival_audible": 0.9816,
+      "survival_inaudible": 1.0241,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.9724,
+      "cos_stft": 0.9838,
+      "projection": 0.9796,
+      "extra_energy": 0.0329,
+      "encoder_moved": 0.1717,
+      "encoder_retention": 0.6422,
+      "encoder_retention_median": 0.6454,
+      "closed_loop": {
+        "clean": 0.5981,
+        "protected": 0.9712,
+        "gain": 0.3731
+      }
+    },
+    "flac": {
+      "label": "FLAC 无损 (对照)",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 0.9999,
+      "survival_audible": 0.9999,
+      "survival_inaudible": 0.9999,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.9982,
+      "cos_stft": 1.0,
+      "projection": 0.9999,
+      "extra_energy": 0.0,
+      "encoder_moved": 0.2683,
+      "encoder_retention": 0.9999,
+      "encoder_retention_median": 1.0,
+      "closed_loop": {
+        "clean": 0.3019,
+        "protected": 0.9731,
+        "gain": 0.6712
+      }
+    },
+    "opus-26k": {
+      "label": "Opus ~26 kbps",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 1.046,
+      "survival_audible": 1.041,
+      "survival_inaudible": 1.0643,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.9455,
+      "cos_stft": 0.944,
+      "projection": 0.965,
+      "extra_energy": 0.1145,
+      "encoder_moved": 0.247,
+      "encoder_retention": 0.9199,
+      "encoder_retention_median": 0.9211,
+      "closed_loop": {
+        "clean": 0.3365,
+        "protected": 0.9788,
+        "gain": 0.6423
+      }
+    },
+    "ogg-35k": {
+      "label": "Ogg Vorbis ~35 kbps",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 1.385,
+      "survival_audible": 1.2885,
+      "survival_inaudible": 1.6772,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.853,
+      "cos_stft": 0.8491,
+      "projection": 0.9965,
+      "extra_energy": 0.3916,
+      "encoder_moved": 0.2345,
+      "encoder_retention": 0.8752,
+      "encoder_retention_median": 0.8793,
+      "closed_loop": {
+        "clean": 0.3135,
+        "protected": 0.9577,
+        "gain": 0.6442
+      }
+    },
+    "mp3-21k": {
+      "label": "MP3 ~21 kbps",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 1.1278,
+      "survival_audible": 1.1028,
+      "survival_inaudible": 1.205,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.9409,
+      "cos_stft": 0.9391,
+      "projection": 0.9967,
+      "extra_energy": 0.1343,
+      "encoder_moved": 0.2515,
+      "encoder_retention": 0.9382,
+      "encoder_retention_median": 0.9378,
+      "closed_loop": {
+        "clean": 0.3,
+        "protected": 0.9615,
+        "gain": 0.6615
+      }
+    },
+    "opus-9k": {
+      "label": "Opus ~9 kbps",
+      "n": 208,
+      "lag_samples": -0.4808,
+      "survival_all": 2.9562,
+      "survival_audible": 2.9676,
+      "survival_inaudible": 3.0152,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.4084,
+      "cos_stft": 0.4068,
+      "projection": 0.6856,
+      "extra_energy": 2.4769,
+      "encoder_moved": 0.1086,
+      "encoder_retention": 0.4059,
+      "encoder_retention_median": 0.3974,
+      "closed_loop": {
+        "clean": 0.6269,
+        "protected": 0.8962,
+        "gain": 0.2693
+      }
+    },
+    "bp300-3400": {
+      "label": "电话带通 300–3400 Hz",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 0.5443,
+      "survival_audible": 0.5246,
+      "survival_inaudible": 0.5941,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.7806,
+      "cos_stft": 0.7874,
+      "projection": 0.5832,
+      "extra_energy": 0.1896,
+      "encoder_moved": 0.0751,
+      "encoder_retention": 0.2815,
+      "encoder_retention_median": 0.2707,
+      "closed_loop": {
+        "clean": 0.8558,
+        "protected": 0.9538,
+        "gain": 0.098
+      }
+    },
+    "smooth": {
+      "label": "5 点滑动平均",
+      "n": 208,
+      "lag_samples": -0.0288,
+      "survival_all": 0.8673,
+      "survival_audible": 0.8686,
+      "survival_inaudible": 0.8613,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.9739,
+      "cos_stft": 0.9754,
+      "projection": 0.9082,
+      "extra_energy": 0.0412,
+      "encoder_moved": 0.1372,
+      "encoder_retention": 0.5106,
+      "encoder_retention_median": 0.5137,
+      "closed_loop": {
+        "clean": 0.7692,
+        "protected": 0.9788,
+        "gain": 0.2096
+      }
+    },
+    "ps+2": {
+      "label": "升高 2 个半音",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 6.173,
+      "survival_audible": null,
+      "survival_inaudible": null,
+      "perturb_power_audible_before": null,
+      "cos_waveform": null,
+      "cos_stft": null,
+      "projection": null,
+      "extra_energy": null,
+      "encoder_moved": 0.0604,
+      "encoder_retention": 0.2248,
+      "encoder_retention_median": 0.2147,
+      "closed_loop": {
+        "clean": 0.9731,
+        "protected": 0.9788,
+        "gain": 0.0057
+      }
+    },
+    "pn20db": {
+      "label": "粉红噪声，信噪比 20 dB",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 1.0007,
+      "survival_audible": 1.0002,
+      "survival_inaudible": 1.0019,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.998,
+      "cos_stft": 0.9996,
+      "projection": 1.0,
+      "extra_energy": 0.0008,
+      "encoder_moved": 0.2508,
+      "encoder_retention": 0.936,
+      "encoder_retention_median": 0.946,
+      "closed_loop": {
+        "clean": 0.3481,
+        "protected": 0.9654,
+        "gain": 0.6173
+      }
+    },
+    "babble10db": {
+      "label": "4 人说话噪声，信噪比 10 dB",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 1.005,
+      "survival_audible": 1.0022,
+      "survival_inaudible": 1.0127,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.9962,
+      "cos_stft": 0.9974,
+      "projection": 0.9997,
+      "extra_energy": 0.0055,
+      "encoder_moved": 0.1422,
+      "encoder_retention": 0.5321,
+      "encoder_retention_median": 0.5276,
+      "closed_loop": {
+        "clean": 0.3712,
+        "protected": 0.9346,
+        "gain": 0.5634
+      }
+    },
+    "reverb": {
+      "label": "混响 0.3 s",
+      "n": 208,
+      "lag_samples": 1.7692,
+      "survival_all": 2.0875,
+      "survival_audible": 2.0466,
+      "survival_inaudible": 2.2353,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.6987,
+      "cos_stft": 0.6914,
+      "projection": 0.9723,
+      "extra_energy": 1.1068,
+      "encoder_moved": 0.0929,
+      "encoder_retention": 0.3477,
+      "encoder_retention_median": 0.3302,
+      "closed_loop": {
+        "clean": 0.5192,
+        "protected": 0.8635,
+        "gain": 0.3443
+      }
+    },
+    "specgate": {
+      "label": "谱门控降噪",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 1.0083,
+      "survival_audible": 1.0107,
+      "survival_inaudible": 1.0005,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.9919,
+      "cos_stft": 0.9891,
+      "projection": 0.9926,
+      "extra_energy": 0.0226,
+      "encoder_moved": 0.2624,
+      "encoder_retention": 0.9784,
+      "encoder_retention_median": 0.9776,
+      "closed_loop": {
+        "clean": 0.2885,
+        "protected": 0.9673,
+        "gain": 0.6788
+      }
+    },
+    "vad-trim": {
+      "label": "去掉全部静音段",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 1.0,
+      "survival_audible": null,
+      "survival_inaudible": null,
+      "perturb_power_audible_before": null,
+      "cos_waveform": null,
+      "cos_stft": null,
+      "projection": null,
+      "extra_energy": null,
+      "encoder_moved": 0.2612,
+      "encoder_retention": 0.9749,
+      "encoder_retention_median": 0.9999,
+      "closed_loop": {
+        "clean": 0.2904,
+        "protected": 0.975,
+        "gain": 0.6846
+      }
+    },
+    "chain-voice": {
+      "label": "语音消息：白噪声 25 dB → MP3 → 电话带通",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 0.5562,
+      "survival_audible": 0.5337,
+      "survival_inaudible": 0.6144,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.7792,
+      "cos_stft": 0.7788,
+      "projection": 0.5832,
+      "extra_energy": 0.2016,
+      "encoder_moved": 0.0764,
+      "encoder_retention": 0.2869,
+      "encoder_retention_median": 0.2772,
+      "closed_loop": {
+        "clean": 0.8635,
+        "protected": 0.9596,
+        "gain": 0.0961
+      }
+    },
+    "chain-denoise": {
+      "label": "先降噪再压缩：谱门控 → MP3",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 1.0137,
+      "survival_audible": 1.0141,
+      "survival_inaudible": 1.0117,
+      "perturb_power_audible_before": 0.73,
+      "cos_waveform": 0.9881,
+      "cos_stft": 0.9852,
+      "projection": 0.9914,
+      "extra_energy": 0.0303,
+      "encoder_moved": 0.2624,
+      "encoder_retention": 0.9787,
+      "encoder_retention_median": 0.9782,
+      "closed_loop": {
+        "clean": 0.3096,
+        "protected": 0.9788,
+        "gain": 0.6692
+      }
+    },
+    "chain-edit": {
+      "label": "变调后压缩：升高 2 个半音 → MP3",
+      "n": 208,
+      "lag_samples": 0.0,
+      "survival_all": 6.1751,
+      "survival_audible": null,
+      "survival_inaudible": null,
+      "perturb_power_audible_before": null,
+      "cos_waveform": null,
+      "cos_stft": null,
+      "projection": null,
+      "extra_energy": null,
+      "encoder_moved": 0.0612,
+      "encoder_retention": 0.2277,
+      "encoder_retention_median": 0.2165,
+      "closed_loop": {
+        "clean": 0.9635,
+        "protected": 0.9808,
+        "gain": 0.0173
+      }
+    },
+    "chain-reverb": {
+      "label": "远场录音：混响 → 白噪声 20 dB → MP3",
+      "n": 208,
+      "lag_samples": 2.1587,
+      "survival_all": 2.166,
+      "survival_audible": 2.0891,
+      "survival_inaudible": 2.403,
+      "perturb_power_audible_before": 0.7299,
+      "cos_waveform": 0.6833,
+      "cos_stft": 0.6762,
+      "projection": 0.9715,
+      "extra_energy": 1.1862,
+      "encoder_moved": 0.0861,
+      "encoder_retention": 0.3225,
+      "encoder_retention_median": 0.2958,
+      "closed_loop": {
+        "clean": 0.6808,
+        "protected": 0.9058,
+        "gain": 0.225
+      }
+    },
+    "chain-strong": {
+      "label": "多重处理：谱门控 → Griffin-Lim 重建 → 低码率 MP3",
+      "n": 208,
+      "lag_samples": 10.4231,
+      "survival_all": 8.1461,
+      "survival_audible": 9.7777,
+      "survival_inaudible": 4.0125,
+      "perturb_power_audible_before": 0.7256,
+      "cos_waveform": 0.0666,
+      "cos_stft": 0.0664,
+      "projection": 0.1865,
+      "extra_energy": 8.0698,
+      "encoder_moved": 0.1796,
+      "encoder_retention": 0.6703,
+      "encoder_retention_median": 0.6622,
+      "closed_loop": {
+        "clean": 0.3346,
+        "protected": 0.9192,
+        "gain": 0.5846
+      }
+    }
+  },
+  "correlation": {
+    "survival_all__vs__protected": {
+      "n": 26,
+      "spearman": -0.289
+    },
+    "survival_all__vs__gain": {
+      "n": 26,
+      "spearman": -0.001
+    },
+    "survival_audible__vs__protected": {
+      "n": 23,
+      "spearman": -0.522
+    },
+    "survival_audible__vs__gain": {
+      "n": 23,
+      "spearman": 0.282
+    },
+    "cos_stft__vs__protected": {
+      "n": 23,
+      "spearman": 0.639
+    },
+    "cos_stft__vs__gain": {
+      "n": 23,
+      "spearman": 0.504
+    },
+    "projection__vs__protected": {
+      "n": 23,
+      "spearman": 0.359
+    },
+    "projection__vs__gain": {
+      "n": 23,
+      "spearman": 0.604
+    },
+    "encoder_retention__vs__protected": {
+      "n": 26,
+      "spearman": 0.266
+    },
+    "encoder_retention__vs__gain": {
+      "n": 26,
+      "spearman": 0.937
+    }
+  }
+}

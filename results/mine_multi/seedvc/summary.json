@@ -1,0 +1,261 @@
+{
+  "cloning_model": "Seed-VC seed-uvit-whisper-small-wavenet (PyPI seed-vc 0.4.3)",
+  "diffusion_steps": 25,
+  "cfg_rate": 0.7,
+  "seed": 0,
+  "source_rule": "next speaker's first test utterance",
+  "convert_seconds": {
+    "clean+none": {
+      "n": 520,
+      "mean": 1.343,
+      "median": 1.359,
+      "max": 3.9
+    },
+    "clean+reverb": {
+      "n": 520,
+      "mean": 1.17,
+      "median": 1.149,
+      "max": 3.3
+    },
+    "protected+none": {
+      "n": 520,
+      "mean": 1.295,
+      "median": 1.299,
+      "max": 2.4
+    },
+    "protected+reverb": {
+      "n": 520,
+      "mean": 1.136,
+      "median": 1.125,
+      "max": 1.5
+    }
+  },
+  "convert_seconds_all": {
+    "n": 2080,
+    "mean": 1.236,
+    "median": 1.204,
+    "max": 3.9
+  },
+  "sv_models": {
+    "ecapa": {
+      "name": "SpeechBrain ECAPA-TDNN",
+      "threshold": 0.4244440793991089,
+      "eer": 0.007935026138909635,
+      "calibration": {
+        "n_positive": 520,
+        "n_negative": 53560,
+        "n_speakers": 104,
+        "calibrated_on": "data/vctk_16k/manifest.csv"
+      },
+      "purify": {
+        "none": {
+          "label": "无",
+          "clean": {
+            "n": 520,
+            "rejection_rate": 0.1712,
+            "rejection_rate_ci95": [
+              0.1412,
+              0.2059
+            ],
+            "similarity_mean": 0.5319
+          },
+          "protected": {
+            "n": 520,
+            "rejection_rate": 0.7808,
+            "rejection_rate_ci95": [
+              0.7432,
+              0.8142
+            ],
+            "similarity_mean": 0.3364
+          }
+        },
+        "reverb": {
+          "label": "混响 0.3 s",
+          "clean": {
+            "n": 520,
+            "rejection_rate": 0.3712,
+            "rejection_rate_ci95": [
+              0.3307,
+              0.4135
+            ],
+            "similarity_mean": 0.4604
+          },
+          "protected": {
+            "n": 520,
+            "rejection_rate": 0.8231,
+            "rejection_rate_ci95": [
+              0.7879,
+              0.8535
+            ],
+            "similarity_mean": 0.3215
+          }
+        }
+      }
+    },
+    "xvect": {
+      "name": "SpeechBrain x-vector",
+      "threshold": 0.9486324787139893,
+      "eer": 0.075,
+      "calibration": {
+        "n_positive": 520,
+        "n_negative": 53560,
+        "n_speakers": 104,
+        "calibrated_on": "data/vctk_16k/manifest.csv"
+      },
+      "purify": {
+        "none": {
+          "label": "无",
+          "clean": {
+            "n": 520,
+            "rejection_rate": 0.35,
+            "rejection_rate_ci95": [
+              0.3102,
+              0.392
+            ],
+            "similarity_mean": 0.9528
+          },
+          "protected": {
+            "n": 520,
+            "rejection_rate": 0.6346,
+            "rejection_rate_ci95": [
+              0.5924,
+              0.6749
+            ],
+            "similarity_mean": 0.9453
+          }
+        },
+        "reverb": {
+          "label": "混响 0.3 s",
+          "clean": {
+            "n": 520,
+            "rejection_rate": 0.7865,
+            "rejection_rate_ci95": [
+              0.7493,
+              0.8196
+            ],
+            "similarity_mean": 0.9392
+          },
+          "protected": {
+            "n": 520,
+            "rejection_rate": 0.8788,
+            "rejection_rate_ci95": [
+              0.848,
+              0.9041
+            ],
+            "similarity_mean": 0.9328
+          }
+        }
+      }
+    },
+    "wavlm": {
+      "name": "WavLM-base-plus-sv",
+      "threshold": 0.8911691904067993,
+      "eer": 0.075,
+      "calibration": {
+        "n_positive": 520,
+        "n_negative": 53560,
+        "n_speakers": 104,
+        "calibrated_on": "data/vctk_16k/manifest.csv"
+      },
+      "purify": {
+        "none": {
+          "label": "无",
+          "clean": {
+            "n": 520,
+            "rejection_rate": 0.55,
+            "rejection_rate_ci95": [
+              0.507,
+              0.5922
+            ],
+            "similarity_mean": 0.8682
+          },
+          "protected": {
+            "n": 520,
+            "rejection_rate": 0.7692,
+            "rejection_rate_ci95": [
+              0.7311,
+              0.8034
+            ],
+            "similarity_mean": 0.8287
+          }
+        },
+        "reverb": {
+          "label": "混响 0.3 s",
+          "clean": {
+            "n": 520,
+            "rejection_rate": 0.6577,
+            "rejection_rate_ci95": [
+              0.6159,
+              0.6972
+            ],
+            "similarity_mean": 0.8539
+          },
+          "protected": {
+            "n": 520,
+            "rejection_rate": 0.7577,
+            "rejection_rate_ci95": [
+              0.7191,
+              0.7925
+            ],
+            "similarity_mean": 0.83
+          }
+        }
+      }
+    },
+    "campp": {
+      "name": "CAMPPlus (Seed-VC 的音色编码器)",
+      "threshold": 0.6137213110923767,
+      "eer": 0.03461538461538462,
+      "calibration": {
+        "n_positive": 520,
+        "n_negative": 53560,
+        "n_speakers": 104,
+        "calibrated_on": "data/vctk_16k/manifest.csv"
+      },
+      "purify": {
+        "none": {
+          "label": "无",
+          "clean": {
+            "n": 520,
+            "rejection_rate": 0.125,
+            "rejection_rate_ci95": [
+              0.0993,
+              0.1562
+            ],
+            "similarity_mean": 0.7127
+          },
+          "protected": {
+            "n": 520,
+            "rejection_rate": 0.6923,
+            "rejection_rate_ci95": [
+              0.6513,
+              0.7304
+            ],
+            "similarity_mean": 0.5673
+          }
+        },
+        "reverb": {
+          "label": "混响 0.3 s",
+          "clean": {
+            "n": 520,
+            "rejection_rate": 0.8192,
+            "rejection_rate_ci95": [
+              0.7839,
+              0.8499
+            ],
+            "similarity_mean": 0.5275
+          },
+          "protected": {
+            "n": 520,
+            "rejection_rate": 0.9712,
+            "rejection_rate_ci95": [
+              0.953,
+              0.9824
+            ],
+            "similarity_mean": 0.4531
+          }
+        }
+      }
+    }
+  }
+}

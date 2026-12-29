@@ -1,0 +1,2238 @@
+{
+  "ecapa": {
+    "name": "SpeechBrain ECAPA-TDNN",
+    "threshold": 0.4244440793991089,
+    "eer": 0.007935026138909635,
+    "calibration": {
+      "n_positive": 520,
+      "n_negative": 53560,
+      "n_speakers": 104,
+      "calibrated_on": "data/vctk_16k/manifest.csv"
+    },
+    "purify": {
+      "none": {
+        "label": "无",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3135,
+          "rejection_rate_ci95": [
+            0.2751,
+            0.3546
+          ],
+          "similarity_mean": 0.4854
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9827,
+          "rejection_rate_ci95": [
+            0.9674,
+            0.9909
+          ],
+          "similarity_mean": 0.1639
+        }
+      },
+      "quant8": {
+        "label": "8-bit 量化",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3942,
+          "rejection_rate_ci95": [
+            0.3532,
+            0.4369
+          ],
+          "similarity_mean": 0.4558
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9712,
+          "rejection_rate_ci95": [
+            0.953,
+            0.9824
+          ],
+          "similarity_mean": 0.1547
+        }
+      },
+      "resample8k": {
+        "label": "8 kHz 降/升采样",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5712,
+          "rejection_rate_ci95": [
+            0.5282,
+            0.613
+          ],
+          "similarity_mean": 0.3854
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9731,
+          "rejection_rate_ci95": [
+            0.9553,
+            0.9839
+          ],
+          "similarity_mean": 0.1742
+        }
+      },
+      "freqfilter": {
+        "label": "搁架滤波 -30 dB",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.9077,
+          "rejection_rate_ci95": [
+            0.8797,
+            0.9297
+          ],
+          "similarity_mean": 0.2406
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9769,
+          "rejection_rate_ci95": [
+            0.9601,
+            0.9868
+          ],
+          "similarity_mean": 0.1623
+        }
+      },
+      "griffinlim": {
+        "label": "梅尔谱 Griffin-Lim 重建",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3346,
+          "rejection_rate_ci95": [
+            0.2954,
+            0.3763
+          ],
+          "similarity_mean": 0.4729
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9288,
+          "rejection_rate_ci95": [
+            0.9035,
+            0.9479
+          ],
+          "similarity_mean": 0.2112
+        }
+      },
+      "mp3-64k": {
+        "label": "MP3 ~64 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3077,
+          "rejection_rate_ci95": [
+            0.2696,
+            0.3487
+          ],
+          "similarity_mean": 0.483
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9769,
+          "rejection_rate_ci95": [
+            0.9601,
+            0.9868
+          ],
+          "similarity_mean": 0.1633
+        }
+      },
+      "mp3-32k": {
+        "label": "MP3 ~36 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.2962,
+          "rejection_rate_ci95": [
+            0.2585,
+            0.3368
+          ],
+          "similarity_mean": 0.4831
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.975,
+          "rejection_rate_ci95": [
+            0.9577,
+            0.9853
+          ],
+          "similarity_mean": 0.1643
+        }
+      },
+      "ulaw8k": {
+        "label": "G.711 mu-law 8 kHz 电话编码",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5962,
+          "rejection_rate_ci95": [
+            0.5534,
+            0.6375
+          ],
+          "similarity_mean": 0.3819
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9712,
+          "rejection_rate_ci95": [
+            0.953,
+            0.9824
+          ],
+          "similarity_mean": 0.1757
+        }
+      },
+      "flac": {
+        "label": "FLAC 无损 (对照)",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3038,
+          "rejection_rate_ci95": [
+            0.2659,
+            0.3447
+          ],
+          "similarity_mean": 0.4855
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9712,
+          "rejection_rate_ci95": [
+            0.953,
+            0.9824
+          ],
+          "similarity_mean": 0.1631
+        }
+      },
+      "opus-26k": {
+        "label": "Opus ~26 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3327,
+          "rejection_rate_ci95": [
+            0.2936,
+            0.3743
+          ],
+          "similarity_mean": 0.4766
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9788,
+          "rejection_rate_ci95": [
+            0.9625,
+            0.9881
+          ],
+          "similarity_mean": 0.1743
+        }
+      },
+      "ogg-35k": {
+        "label": "Ogg Vorbis ~35 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3115,
+          "rejection_rate_ci95": [
+            0.2732,
+            0.3526
+          ],
+          "similarity_mean": 0.4816
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9577,
+          "rejection_rate_ci95": [
+            0.9368,
+            0.9719
+          ],
+          "similarity_mean": 0.189
+        }
+      },
+      "mp3-21k": {
+        "label": "MP3 ~21 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3,
+          "rejection_rate_ci95": [
+            0.2622,
+            0.3407
+          ],
+          "similarity_mean": 0.4823
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9596,
+          "rejection_rate_ci95": [
+            0.9391,
+            0.9734
+          ],
+          "similarity_mean": 0.1771
+        }
+      },
+      "opus-9k": {
+        "label": "Opus ~9 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.625,
+          "rejection_rate_ci95": [
+            0.5826,
+            0.6656
+          ],
+          "similarity_mean": 0.3777
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8962,
+          "rejection_rate_ci95": [
+            0.867,
+            0.9195
+          ],
+          "similarity_mean": 0.2512
+        }
+      },
+      "bp300-3400": {
+        "label": "电话带通 300–3400 Hz",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8538,
+          "rejection_rate_ci95": [
+            0.8209,
+            0.8816
+          ],
+          "similarity_mean": 0.2963
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9538,
+          "rejection_rate_ci95": [
+            0.9322,
+            0.9688
+          ],
+          "similarity_mean": 0.2017
+        }
+      },
+      "smooth": {
+        "label": "5 点滑动平均",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.7692,
+          "rejection_rate_ci95": [
+            0.7311,
+            0.8034
+          ],
+          "similarity_mean": 0.3347
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9788,
+          "rejection_rate_ci95": [
+            0.9625,
+            0.9881
+          ],
+          "similarity_mean": 0.1855
+        }
+      },
+      "ps+2": {
+        "label": "升高 2 个半音",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.9712,
+          "rejection_rate_ci95": [
+            0.953,
+            0.9824
+          ],
+          "similarity_mean": 0.2288
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9788,
+          "rejection_rate_ci95": [
+            0.9625,
+            0.9881
+          ],
+          "similarity_mean": 0.2042
+        }
+      },
+      "pn20db": {
+        "label": "粉红噪声，信噪比 20 dB",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3481,
+          "rejection_rate_ci95": [
+            0.3084,
+            0.39
+          ],
+          "similarity_mean": 0.4708
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9654,
+          "rejection_rate_ci95": [
+            0.9459,
+            0.978
+          ],
+          "similarity_mean": 0.179
+        }
+      },
+      "babble10db": {
+        "label": "4 人说话噪声，信噪比 10 dB",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3731,
+          "rejection_rate_ci95": [
+            0.3326,
+            0.4154
+          ],
+          "similarity_mean": 0.4527
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9346,
+          "rejection_rate_ci95": [
+            0.91,
+            0.9528
+          ],
+          "similarity_mean": 0.2227
+        }
+      },
+      "reverb": {
+        "label": "混响 0.3 s",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5173,
+          "rejection_rate_ci95": [
+            0.4744,
+            0.56
+          ],
+          "similarity_mean": 0.4182
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8635,
+          "rejection_rate_ci95": [
+            0.8313,
+            0.8903
+          ],
+          "similarity_mean": 0.2751
+        }
+      },
+      "specgate": {
+        "label": "谱门控降噪",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.2885,
+          "rejection_rate_ci95": [
+            0.2512,
+            0.3288
+          ],
+          "similarity_mean": 0.491
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9654,
+          "rejection_rate_ci95": [
+            0.9459,
+            0.978
+          ],
+          "similarity_mean": 0.1671
+        }
+      },
+      "vad-trim": {
+        "label": "去掉全部静音段",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.2962,
+          "rejection_rate_ci95": [
+            0.2585,
+            0.3368
+          ],
+          "similarity_mean": 0.4825
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.975,
+          "rejection_rate_ci95": [
+            0.9577,
+            0.9853
+          ],
+          "similarity_mean": 0.1646
+        }
+      },
+      "chain-voice": {
+        "label": "语音消息：白噪声 25 dB → MP3 → 电话带通",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8673,
+          "rejection_rate_ci95": [
+            0.8354,
+            0.8938
+          ],
+          "similarity_mean": 0.2903
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9596,
+          "rejection_rate_ci95": [
+            0.9391,
+            0.9734
+          ],
+          "similarity_mean": 0.1985
+        }
+      },
+      "chain-denoise": {
+        "label": "先降噪再压缩：谱门控 → MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3077,
+          "rejection_rate_ci95": [
+            0.2696,
+            0.3487
+          ],
+          "similarity_mean": 0.4875
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9769,
+          "rejection_rate_ci95": [
+            0.9601,
+            0.9868
+          ],
+          "similarity_mean": 0.1691
+        }
+      },
+      "chain-edit": {
+        "label": "变调后压缩：升高 2 个半音 → MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.9635,
+          "rejection_rate_ci95": [
+            0.9436,
+            0.9765
+          ],
+          "similarity_mean": 0.2304
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9808,
+          "rejection_rate_ci95": [
+            0.965,
+            0.9895
+          ],
+          "similarity_mean": 0.2025
+        }
+      },
+      "chain-reverb": {
+        "label": "远场录音：混响 → 白噪声 20 dB → MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6808,
+          "rejection_rate_ci95": [
+            0.6395,
+            0.7194
+          ],
+          "similarity_mean": 0.3634
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9058,
+          "rejection_rate_ci95": [
+            0.8776,
+            0.928
+          ],
+          "similarity_mean": 0.2557
+        }
+      },
+      "chain-strong": {
+        "label": "多重处理：谱门控 → Griffin-Lim 重建 → 低码率 MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.3327,
+          "rejection_rate_ci95": [
+            0.2936,
+            0.3743
+          ],
+          "similarity_mean": 0.4755
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9192,
+          "rejection_rate_ci95": [
+            0.8926,
+            0.9397
+          ],
+          "similarity_mean": 0.227
+        }
+      }
+    }
+  },
+  "xvect": {
+    "name": "SpeechBrain x-vector",
+    "threshold": 0.9486324787139893,
+    "eer": 0.075,
+    "calibration": {
+      "n_positive": 520,
+      "n_negative": 53560,
+      "n_speakers": 104,
+      "calibrated_on": "data/vctk_16k/manifest.csv"
+    },
+    "purify": {
+      "none": {
+        "label": "无",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6269,
+          "rejection_rate_ci95": [
+            0.5846,
+            0.6674
+          ],
+          "similarity_mean": 0.9457
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9827,
+          "rejection_rate_ci95": [
+            0.9674,
+            0.9909
+          ],
+          "similarity_mean": 0.9132
+        }
+      },
+      "quant8": {
+        "label": "8-bit 量化",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6769,
+          "rejection_rate_ci95": [
+            0.6356,
+            0.7157
+          ],
+          "similarity_mean": 0.9427
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9865,
+          "rejection_rate_ci95": [
+            0.9725,
+            0.9935
+          ],
+          "similarity_mean": 0.9118
+        }
+      },
+      "resample8k": {
+        "label": "8 kHz 降/升采样",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.7615,
+          "rejection_rate_ci95": [
+            0.7231,
+            0.7962
+          ],
+          "similarity_mean": 0.9376
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9712,
+          "rejection_rate_ci95": [
+            0.953,
+            0.9824
+          ],
+          "similarity_mean": 0.9163
+        }
+      },
+      "freqfilter": {
+        "label": "搁架滤波 -30 dB",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.9346,
+          "rejection_rate_ci95": [
+            0.91,
+            0.9528
+          ],
+          "similarity_mean": 0.924
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9769,
+          "rejection_rate_ci95": [
+            0.9601,
+            0.9868
+          ],
+          "similarity_mean": 0.9158
+        }
+      },
+      "griffinlim": {
+        "label": "梅尔谱 Griffin-Lim 重建",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6231,
+          "rejection_rate_ci95": [
+            0.5807,
+            0.6637
+          ],
+          "similarity_mean": 0.9457
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9538,
+          "rejection_rate_ci95": [
+            0.9322,
+            0.9688
+          ],
+          "similarity_mean": 0.9219
+        }
+      },
+      "mp3-64k": {
+        "label": "MP3 ~64 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6135,
+          "rejection_rate_ci95": [
+            0.5709,
+            0.6543
+          ],
+          "similarity_mean": 0.9457
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9885,
+          "rejection_rate_ci95": [
+            0.9751,
+            0.9947
+          ],
+          "similarity_mean": 0.9135
+        }
+      },
+      "mp3-32k": {
+        "label": "MP3 ~36 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6269,
+          "rejection_rate_ci95": [
+            0.5846,
+            0.6674
+          ],
+          "similarity_mean": 0.9456
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.975,
+          "rejection_rate_ci95": [
+            0.9577,
+            0.9853
+          ],
+          "similarity_mean": 0.9148
+        }
+      },
+      "ulaw8k": {
+        "label": "G.711 mu-law 8 kHz 电话编码",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.7808,
+          "rejection_rate_ci95": [
+            0.7432,
+            0.8142
+          ],
+          "similarity_mean": 0.9372
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9788,
+          "rejection_rate_ci95": [
+            0.9625,
+            0.9881
+          ],
+          "similarity_mean": 0.9164
+        }
+      },
+      "flac": {
+        "label": "FLAC 无损 (对照)",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6327,
+          "rejection_rate_ci95": [
+            0.5904,
+            0.673
+          ],
+          "similarity_mean": 0.9458
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9788,
+          "rejection_rate_ci95": [
+            0.9625,
+            0.9881
+          ],
+          "similarity_mean": 0.9135
+        }
+      },
+      "opus-26k": {
+        "label": "Opus ~26 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6385,
+          "rejection_rate_ci95": [
+            0.5963,
+            0.6786
+          ],
+          "similarity_mean": 0.9454
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9808,
+          "rejection_rate_ci95": [
+            0.965,
+            0.9895
+          ],
+          "similarity_mean": 0.9161
+        }
+      },
+      "ogg-35k": {
+        "label": "Ogg Vorbis ~35 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6288,
+          "rejection_rate_ci95": [
+            0.5865,
+            0.6693
+          ],
+          "similarity_mean": 0.9452
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9769,
+          "rejection_rate_ci95": [
+            0.9601,
+            0.9868
+          ],
+          "similarity_mean": 0.919
+        }
+      },
+      "mp3-21k": {
+        "label": "MP3 ~21 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6327,
+          "rejection_rate_ci95": [
+            0.5904,
+            0.673
+          ],
+          "similarity_mean": 0.9454
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9808,
+          "rejection_rate_ci95": [
+            0.965,
+            0.9895
+          ],
+          "similarity_mean": 0.9167
+        }
+      },
+      "opus-9k": {
+        "label": "Opus ~9 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.7692,
+          "rejection_rate_ci95": [
+            0.7311,
+            0.8034
+          ],
+          "similarity_mean": 0.9382
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9385,
+          "rejection_rate_ci95": [
+            0.9144,
+            0.9561
+          ],
+          "similarity_mean": 0.9277
+        }
+      },
+      "bp300-3400": {
+        "label": "电话带通 300–3400 Hz",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8769,
+          "rejection_rate_ci95": [
+            0.8459,
+            0.9024
+          ],
+          "similarity_mean": 0.9312
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9673,
+          "rejection_rate_ci95": [
+            0.9483,
+            0.9795
+          ],
+          "similarity_mean": 0.922
+        }
+      },
+      "smooth": {
+        "label": "5 点滑动平均",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8942,
+          "rejection_rate_ci95": [
+            0.8648,
+            0.9178
+          ],
+          "similarity_mean": 0.931
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9885,
+          "rejection_rate_ci95": [
+            0.9751,
+            0.9947
+          ],
+          "similarity_mean": 0.916
+        }
+      },
+      "ps+2": {
+        "label": "升高 2 个半音",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.9192,
+          "rejection_rate_ci95": [
+            0.8926,
+            0.9397
+          ],
+          "similarity_mean": 0.9245
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9423,
+          "rejection_rate_ci95": [
+            0.9188,
+            0.9593
+          ],
+          "similarity_mean": 0.9225
+        }
+      },
+      "pn20db": {
+        "label": "粉红噪声，信噪比 20 dB",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6481,
+          "rejection_rate_ci95": [
+            0.6061,
+            0.6879
+          ],
+          "similarity_mean": 0.9448
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9788,
+          "rejection_rate_ci95": [
+            0.9625,
+            0.9881
+          ],
+          "similarity_mean": 0.9169
+        }
+      },
+      "babble10db": {
+        "label": "4 人说话噪声，信噪比 10 dB",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6462,
+          "rejection_rate_ci95": [
+            0.6041,
+            0.686
+          ],
+          "similarity_mean": 0.9443
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9327,
+          "rejection_rate_ci95": [
+            0.9078,
+            0.9512
+          ],
+          "similarity_mean": 0.9253
+        }
+      },
+      "reverb": {
+        "label": "混响 0.3 s",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.7096,
+          "rejection_rate_ci95": [
+            0.6692,
+            0.747
+          ],
+          "similarity_mean": 0.9421
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9173,
+          "rejection_rate_ci95": [
+            0.8905,
+            0.938
+          ],
+          "similarity_mean": 0.9308
+        }
+      },
+      "specgate": {
+        "label": "谱门控降噪",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.575,
+          "rejection_rate_ci95": [
+            0.5321,
+            0.6168
+          ],
+          "similarity_mean": 0.9465
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9827,
+          "rejection_rate_ci95": [
+            0.9674,
+            0.9909
+          ],
+          "similarity_mean": 0.9151
+        }
+      },
+      "vad-trim": {
+        "label": "去掉全部静音段",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6173,
+          "rejection_rate_ci95": [
+            0.5748,
+            0.6581
+          ],
+          "similarity_mean": 0.9459
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9769,
+          "rejection_rate_ci95": [
+            0.9601,
+            0.9868
+          ],
+          "similarity_mean": 0.9139
+        }
+      },
+      "chain-voice": {
+        "label": "语音消息：白噪声 25 dB → MP3 → 电话带通",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8885,
+          "rejection_rate_ci95": [
+            0.8585,
+            0.9127
+          ],
+          "similarity_mean": 0.931
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9808,
+          "rejection_rate_ci95": [
+            0.965,
+            0.9895
+          ],
+          "similarity_mean": 0.9217
+        }
+      },
+      "chain-denoise": {
+        "label": "先降噪再压缩：谱门控 → MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5808,
+          "rejection_rate_ci95": [
+            0.5379,
+            0.6224
+          ],
+          "similarity_mean": 0.9467
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9769,
+          "rejection_rate_ci95": [
+            0.9601,
+            0.9868
+          ],
+          "similarity_mean": 0.9148
+        }
+      },
+      "chain-edit": {
+        "label": "变调后压缩：升高 2 个半音 → MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.9404,
+          "rejection_rate_ci95": [
+            0.9166,
+            0.9577
+          ],
+          "similarity_mean": 0.9246
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9423,
+          "rejection_rate_ci95": [
+            0.9188,
+            0.9593
+          ],
+          "similarity_mean": 0.9224
+        }
+      },
+      "chain-reverb": {
+        "label": "远场录音：混响 → 白噪声 20 dB → MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8212,
+          "rejection_rate_ci95": [
+            0.7859,
+            0.8517
+          ],
+          "similarity_mean": 0.9368
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9365,
+          "rejection_rate_ci95": [
+            0.9122,
+            0.9545
+          ],
+          "similarity_mean": 0.9278
+        }
+      },
+      "chain-strong": {
+        "label": "多重处理：谱门控 → Griffin-Lim 重建 → 低码率 MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5904,
+          "rejection_rate_ci95": [
+            0.5476,
+            0.6318
+          ],
+          "similarity_mean": 0.9463
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9365,
+          "rejection_rate_ci95": [
+            0.9122,
+            0.9545
+          ],
+          "similarity_mean": 0.9243
+        }
+      }
+    }
+  },
+  "wavlm": {
+    "name": "WavLM-base-plus-sv",
+    "threshold": 0.8911691904067993,
+    "eer": 0.075,
+    "calibration": {
+      "n_positive": 520,
+      "n_negative": 53560,
+      "n_speakers": 104,
+      "calibrated_on": "data/vctk_16k/manifest.csv"
+    },
+    "purify": {
+      "none": {
+        "label": "无",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5846,
+          "rejection_rate_ci95": [
+            0.5418,
+            0.6262
+          ],
+          "similarity_mean": 0.8578
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9077,
+          "rejection_rate_ci95": [
+            0.8797,
+            0.9297
+          ],
+          "similarity_mean": 0.7507
+        }
+      },
+      "quant8": {
+        "label": "8-bit 量化",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5942,
+          "rejection_rate_ci95": [
+            0.5515,
+            0.6356
+          ],
+          "similarity_mean": 0.857
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8942,
+          "rejection_rate_ci95": [
+            0.8648,
+            0.9178
+          ],
+          "similarity_mean": 0.7524
+        }
+      },
+      "resample8k": {
+        "label": "8 kHz 降/升采样",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6577,
+          "rejection_rate_ci95": [
+            0.6159,
+            0.6972
+          ],
+          "similarity_mean": 0.8456
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8269,
+          "rejection_rate_ci95": [
+            0.792,
+            0.857
+          ],
+          "similarity_mean": 0.7783
+        }
+      },
+      "freqfilter": {
+        "label": "搁架滤波 -30 dB",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8154,
+          "rejection_rate_ci95": [
+            0.7798,
+            0.8464
+          ],
+          "similarity_mean": 0.8026
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.875,
+          "rejection_rate_ci95": [
+            0.8438,
+            0.9007
+          ],
+          "similarity_mean": 0.7718
+        }
+      },
+      "griffinlim": {
+        "label": "梅尔谱 Griffin-Lim 重建",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5942,
+          "rejection_rate_ci95": [
+            0.5515,
+            0.6356
+          ],
+          "similarity_mean": 0.8604
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8308,
+          "rejection_rate_ci95": [
+            0.7961,
+            0.8605
+          ],
+          "similarity_mean": 0.7902
+        }
+      },
+      "mp3-64k": {
+        "label": "MP3 ~64 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6038,
+          "rejection_rate_ci95": [
+            0.5612,
+            0.645
+          ],
+          "similarity_mean": 0.86
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9058,
+          "rejection_rate_ci95": [
+            0.8776,
+            0.928
+          ],
+          "similarity_mean": 0.7528
+        }
+      },
+      "mp3-32k": {
+        "label": "MP3 ~36 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5942,
+          "rejection_rate_ci95": [
+            0.5515,
+            0.6356
+          ],
+          "similarity_mean": 0.8598
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8846,
+          "rejection_rate_ci95": [
+            0.8543,
+            0.9093
+          ],
+          "similarity_mean": 0.7607
+        }
+      },
+      "ulaw8k": {
+        "label": "G.711 mu-law 8 kHz 电话编码",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6635,
+          "rejection_rate_ci95": [
+            0.6218,
+            0.7027
+          ],
+          "similarity_mean": 0.8431
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8538,
+          "rejection_rate_ci95": [
+            0.8209,
+            0.8816
+          ],
+          "similarity_mean": 0.7747
+        }
+      },
+      "flac": {
+        "label": "FLAC 无损 (对照)",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6096,
+          "rejection_rate_ci95": [
+            0.567,
+            0.6506
+          ],
+          "similarity_mean": 0.8583
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8885,
+          "rejection_rate_ci95": [
+            0.8585,
+            0.9127
+          ],
+          "similarity_mean": 0.7516
+        }
+      },
+      "opus-26k": {
+        "label": "Opus ~26 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5846,
+          "rejection_rate_ci95": [
+            0.5418,
+            0.6262
+          ],
+          "similarity_mean": 0.8598
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8808,
+          "rejection_rate_ci95": [
+            0.8501,
+            0.9059
+          ],
+          "similarity_mean": 0.7653
+        }
+      },
+      "ogg-35k": {
+        "label": "Ogg Vorbis ~35 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5808,
+          "rejection_rate_ci95": [
+            0.5379,
+            0.6224
+          ],
+          "similarity_mean": 0.8585
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8635,
+          "rejection_rate_ci95": [
+            0.8313,
+            0.8903
+          ],
+          "similarity_mean": 0.7757
+        }
+      },
+      "mp3-21k": {
+        "label": "MP3 ~21 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5981,
+          "rejection_rate_ci95": [
+            0.5554,
+            0.6393
+          ],
+          "similarity_mean": 0.8575
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8846,
+          "rejection_rate_ci95": [
+            0.8543,
+            0.9093
+          ],
+          "similarity_mean": 0.7639
+        }
+      },
+      "opus-9k": {
+        "label": "Opus ~9 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6846,
+          "rejection_rate_ci95": [
+            0.6434,
+            0.7231
+          ],
+          "similarity_mean": 0.8407
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.7788,
+          "rejection_rate_ci95": [
+            0.7412,
+            0.8124
+          ],
+          "similarity_mean": 0.81
+        }
+      },
+      "bp300-3400": {
+        "label": "电话带通 300–3400 Hz",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.675,
+          "rejection_rate_ci95": [
+            0.6336,
+            0.7138
+          ],
+          "similarity_mean": 0.8403
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.7712,
+          "rejection_rate_ci95": [
+            0.7331,
+            0.8052
+          ],
+          "similarity_mean": 0.8157
+        }
+      },
+      "smooth": {
+        "label": "5 点滑动平均",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6769,
+          "rejection_rate_ci95": [
+            0.6356,
+            0.7157
+          ],
+          "similarity_mean": 0.8365
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.85,
+          "rejection_rate_ci95": [
+            0.8167,
+            0.8781
+          ],
+          "similarity_mean": 0.7867
+        }
+      },
+      "ps+2": {
+        "label": "升高 2 个半音",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8077,
+          "rejection_rate_ci95": [
+            0.7716,
+            0.8393
+          ],
+          "similarity_mean": 0.7995
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8288,
+          "rejection_rate_ci95": [
+            0.7941,
+            0.8588
+          ],
+          "similarity_mean": 0.7952
+        }
+      },
+      "pn20db": {
+        "label": "粉红噪声，信噪比 20 dB",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5962,
+          "rejection_rate_ci95": [
+            0.5534,
+            0.6375
+          ],
+          "similarity_mean": 0.8586
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8712,
+          "rejection_rate_ci95": [
+            0.8396,
+            0.8973
+          ],
+          "similarity_mean": 0.7688
+        }
+      },
+      "babble10db": {
+        "label": "4 人说话噪声，信噪比 10 dB",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6058,
+          "rejection_rate_ci95": [
+            0.5631,
+            0.6468
+          ],
+          "similarity_mean": 0.8541
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8173,
+          "rejection_rate_ci95": [
+            0.7818,
+            0.8482
+          ],
+          "similarity_mean": 0.7991
+        }
+      },
+      "reverb": {
+        "label": "混响 0.3 s",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6327,
+          "rejection_rate_ci95": [
+            0.5904,
+            0.673
+          ],
+          "similarity_mean": 0.8505
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.7135,
+          "rejection_rate_ci95": [
+            0.6731,
+            0.7506
+          ],
+          "similarity_mean": 0.8215
+        }
+      },
+      "specgate": {
+        "label": "谱门控降噪",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5654,
+          "rejection_rate_ci95": [
+            0.5225,
+            0.6074
+          ],
+          "similarity_mean": 0.8608
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8846,
+          "rejection_rate_ci95": [
+            0.8543,
+            0.9093
+          ],
+          "similarity_mean": 0.761
+        }
+      },
+      "vad-trim": {
+        "label": "去掉全部静音段",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5827,
+          "rejection_rate_ci95": [
+            0.5399,
+            0.6243
+          ],
+          "similarity_mean": 0.8595
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9135,
+          "rejection_rate_ci95": [
+            0.8862,
+            0.9347
+          ],
+          "similarity_mean": 0.7531
+        }
+      },
+      "chain-voice": {
+        "label": "语音消息：白噪声 25 dB → MP3 → 电话带通",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6904,
+          "rejection_rate_ci95": [
+            0.6494,
+            0.7286
+          ],
+          "similarity_mean": 0.835
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.7942,
+          "rejection_rate_ci95": [
+            0.7574,
+            0.8268
+          ],
+          "similarity_mean": 0.8092
+        }
+      },
+      "chain-denoise": {
+        "label": "先降噪再压缩：谱门控 → MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5827,
+          "rejection_rate_ci95": [
+            0.5399,
+            0.6243
+          ],
+          "similarity_mean": 0.8592
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9038,
+          "rejection_rate_ci95": [
+            0.8755,
+            0.9263
+          ],
+          "similarity_mean": 0.759
+        }
+      },
+      "chain-edit": {
+        "label": "变调后压缩：升高 2 个半音 → MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8115,
+          "rejection_rate_ci95": [
+            0.7757,
+            0.8428
+          ],
+          "similarity_mean": 0.7972
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8058,
+          "rejection_rate_ci95": [
+            0.7696,
+            0.8375
+          ],
+          "similarity_mean": 0.7928
+        }
+      },
+      "chain-reverb": {
+        "label": "远场录音：混响 → 白噪声 20 dB → MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6365,
+          "rejection_rate_ci95": [
+            0.5943,
+            0.6767
+          ],
+          "similarity_mean": 0.8408
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.7538,
+          "rejection_rate_ci95": [
+            0.715,
+            0.7889
+          ],
+          "similarity_mean": 0.8162
+        }
+      },
+      "chain-strong": {
+        "label": "多重处理：谱门控 → Griffin-Lim 重建 → 低码率 MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5808,
+          "rejection_rate_ci95": [
+            0.5379,
+            0.6224
+          ],
+          "similarity_mean": 0.8596
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.8173,
+          "rejection_rate_ci95": [
+            0.7818,
+            0.8482
+          ],
+          "similarity_mean": 0.7989
+        }
+      }
+    }
+  },
+  "campp": {
+    "name": "CAMPPlus (Seed-VC 的音色编码器)",
+    "threshold": 0.6137213110923767,
+    "eer": 0.03461538461538462,
+    "calibration": {
+      "n_positive": 520,
+      "n_negative": 53560,
+      "n_speakers": 104,
+      "calibrated_on": "data/vctk_16k/manifest.csv"
+    },
+    "purify": {
+      "none": {
+        "label": "无",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5808,
+          "rejection_rate_ci95": [
+            0.5379,
+            0.6224
+          ],
+          "similarity_mean": 0.5982
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9904,
+          "rejection_rate_ci95": [
+            0.9777,
+            0.9959
+          ],
+          "similarity_mean": 0.3611
+        }
+      },
+      "quant8": {
+        "label": "8-bit 量化",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6346,
+          "rejection_rate_ci95": [
+            0.5924,
+            0.6749
+          ],
+          "similarity_mean": 0.5734
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9923,
+          "rejection_rate_ci95": [
+            0.9804,
+            0.997
+          ],
+          "similarity_mean": 0.3531
+        }
+      },
+      "resample8k": {
+        "label": "8 kHz 降/升采样",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6962,
+          "rejection_rate_ci95": [
+            0.6553,
+            0.7341
+          ],
+          "similarity_mean": 0.5451
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9865,
+          "rejection_rate_ci95": [
+            0.9725,
+            0.9935
+          ],
+          "similarity_mean": 0.3811
+        }
+      },
+      "freqfilter": {
+        "label": "搁架滤波 -30 dB",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.9212,
+          "rejection_rate_ci95": [
+            0.8948,
+            0.9413
+          ],
+          "similarity_mean": 0.4513
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9769,
+          "rejection_rate_ci95": [
+            0.9601,
+            0.9868
+          ],
+          "similarity_mean": 0.3939
+        }
+      },
+      "griffinlim": {
+        "label": "梅尔谱 Griffin-Lim 重建",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5731,
+          "rejection_rate_ci95": [
+            0.5302,
+            0.6149
+          ],
+          "similarity_mean": 0.5957
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9692,
+          "rejection_rate_ci95": [
+            0.9506,
+            0.981
+          ],
+          "similarity_mean": 0.4123
+        }
+      },
+      "mp3-64k": {
+        "label": "MP3 ~64 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5635,
+          "rejection_rate_ci95": [
+            0.5205,
+            0.6055
+          ],
+          "similarity_mean": 0.5987
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9942,
+          "rejection_rate_ci95": [
+            0.9832,
+            0.998
+          ],
+          "similarity_mean": 0.3586
+        }
+      },
+      "mp3-32k": {
+        "label": "MP3 ~36 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5731,
+          "rejection_rate_ci95": [
+            0.5302,
+            0.6149
+          ],
+          "similarity_mean": 0.597
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9846,
+          "rejection_rate_ci95": [
+            0.9699,
+            0.9922
+          ],
+          "similarity_mean": 0.3668
+        }
+      },
+      "ulaw8k": {
+        "label": "G.711 mu-law 8 kHz 电话编码",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.7192,
+          "rejection_rate_ci95": [
+            0.6791,
+            0.7561
+          ],
+          "similarity_mean": 0.5396
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9827,
+          "rejection_rate_ci95": [
+            0.9674,
+            0.9909
+          ],
+          "similarity_mean": 0.3828
+        }
+      },
+      "flac": {
+        "label": "FLAC 无损 (对照)",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5558,
+          "rejection_rate_ci95": [
+            0.5128,
+            0.5979
+          ],
+          "similarity_mean": 0.6008
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9885,
+          "rejection_rate_ci95": [
+            0.9751,
+            0.9947
+          ],
+          "similarity_mean": 0.3635
+        }
+      },
+      "opus-26k": {
+        "label": "Opus ~26 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5615,
+          "rejection_rate_ci95": [
+            0.5186,
+            0.6036
+          ],
+          "similarity_mean": 0.594
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9827,
+          "rejection_rate_ci95": [
+            0.9674,
+            0.9909
+          ],
+          "similarity_mean": 0.376
+        }
+      },
+      "ogg-35k": {
+        "label": "Ogg Vorbis ~35 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5558,
+          "rejection_rate_ci95": [
+            0.5128,
+            0.5979
+          ],
+          "similarity_mean": 0.5951
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9808,
+          "rejection_rate_ci95": [
+            0.965,
+            0.9895
+          ],
+          "similarity_mean": 0.3855
+        }
+      },
+      "mp3-21k": {
+        "label": "MP3 ~21 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.55,
+          "rejection_rate_ci95": [
+            0.507,
+            0.5922
+          ],
+          "similarity_mean": 0.5991
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9885,
+          "rejection_rate_ci95": [
+            0.9751,
+            0.9947
+          ],
+          "similarity_mean": 0.3748
+        }
+      },
+      "opus-9k": {
+        "label": "Opus ~9 kbps",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.7365,
+          "rejection_rate_ci95": [
+            0.697,
+            0.7726
+          ],
+          "similarity_mean": 0.5403
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9346,
+          "rejection_rate_ci95": [
+            0.91,
+            0.9528
+          ],
+          "similarity_mean": 0.449
+        }
+      },
+      "bp300-3400": {
+        "label": "电话带通 300–3400 Hz",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8981,
+          "rejection_rate_ci95": [
+            0.8691,
+            0.9212
+          ],
+          "similarity_mean": 0.4808
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9788,
+          "rejection_rate_ci95": [
+            0.9625,
+            0.9881
+          ],
+          "similarity_mean": 0.415
+        }
+      },
+      "smooth": {
+        "label": "5 点滑动平均",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8596,
+          "rejection_rate_ci95": [
+            0.8271,
+            0.8868
+          ],
+          "similarity_mean": 0.5034
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9731,
+          "rejection_rate_ci95": [
+            0.9553,
+            0.9839
+          ],
+          "similarity_mean": 0.3984
+        }
+      },
+      "ps+2": {
+        "label": "升高 2 个半音",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.9731,
+          "rejection_rate_ci95": [
+            0.9553,
+            0.9839
+          ],
+          "similarity_mean": 0.3972
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9788,
+          "rejection_rate_ci95": [
+            0.9625,
+            0.9881
+          ],
+          "similarity_mean": 0.3795
+        }
+      },
+      "pn20db": {
+        "label": "粉红噪声，信噪比 20 dB",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5962,
+          "rejection_rate_ci95": [
+            0.5534,
+            0.6375
+          ],
+          "similarity_mean": 0.5887
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9769,
+          "rejection_rate_ci95": [
+            0.9601,
+            0.9868
+          ],
+          "similarity_mean": 0.3757
+        }
+      },
+      "babble10db": {
+        "label": "4 人说话噪声，信噪比 10 dB",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.6346,
+          "rejection_rate_ci95": [
+            0.5924,
+            0.6749
+          ],
+          "similarity_mean": 0.5797
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9577,
+          "rejection_rate_ci95": [
+            0.9368,
+            0.9719
+          ],
+          "similarity_mean": 0.4219
+        }
+      },
+      "reverb": {
+        "label": "混响 0.3 s",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.7173,
+          "rejection_rate_ci95": [
+            0.6771,
+            0.7543
+          ],
+          "similarity_mean": 0.5579
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9115,
+          "rejection_rate_ci95": [
+            0.884,
+            0.933
+          ],
+          "similarity_mean": 0.4657
+        }
+      },
+      "specgate": {
+        "label": "谱门控降噪",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5038,
+          "rejection_rate_ci95": [
+            0.461,
+            0.5466
+          ],
+          "similarity_mean": 0.6061
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9846,
+          "rejection_rate_ci95": [
+            0.9699,
+            0.9922
+          ],
+          "similarity_mean": 0.3729
+        }
+      },
+      "vad-trim": {
+        "label": "去掉全部静音段",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5558,
+          "rejection_rate_ci95": [
+            0.5128,
+            0.5979
+          ],
+          "similarity_mean": 0.599
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9865,
+          "rejection_rate_ci95": [
+            0.9725,
+            0.9935
+          ],
+          "similarity_mean": 0.3617
+        }
+      },
+      "chain-voice": {
+        "label": "语音消息：白噪声 25 dB → MP3 → 电话带通",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.9115,
+          "rejection_rate_ci95": [
+            0.884,
+            0.933
+          ],
+          "similarity_mean": 0.4788
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9808,
+          "rejection_rate_ci95": [
+            0.965,
+            0.9895
+          ],
+          "similarity_mean": 0.415
+        }
+      },
+      "chain-denoise": {
+        "label": "先降噪再压缩：谱门控 → MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5173,
+          "rejection_rate_ci95": [
+            0.4744,
+            0.56
+          ],
+          "similarity_mean": 0.6095
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9846,
+          "rejection_rate_ci95": [
+            0.9699,
+            0.9922
+          ],
+          "similarity_mean": 0.3711
+        }
+      },
+      "chain-edit": {
+        "label": "变调后压缩：升高 2 个半音 → MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.9731,
+          "rejection_rate_ci95": [
+            0.9553,
+            0.9839
+          ],
+          "similarity_mean": 0.3985
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9846,
+          "rejection_rate_ci95": [
+            0.9699,
+            0.9922
+          ],
+          "similarity_mean": 0.3787
+        }
+      },
+      "chain-reverb": {
+        "label": "远场录音：混响 → 白噪声 20 dB → MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.8365,
+          "rejection_rate_ci95": [
+            0.8023,
+            0.8658
+          ],
+          "similarity_mean": 0.521
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.95,
+          "rejection_rate_ci95": [
+            0.9277,
+            0.9657
+          ],
+          "similarity_mean": 0.4485
+        }
+      },
+      "chain-strong": {
+        "label": "多重处理：谱门控 → Griffin-Lim 重建 → 低码率 MP3",
+        "clean": {
+          "n": 520,
+          "rejection_rate": 0.5635,
+          "rejection_rate_ci95": [
+            0.5205,
+            0.6055
+          ],
+          "similarity_mean": 0.6034
+        },
+        "protected": {
+          "n": 520,
+          "rejection_rate": 0.9519,
+          "rejection_rate_ci95": [
+            0.93,
+            0.9672
+          ],
+          "similarity_mean": 0.4281
+        }
+      }
+    }
+  }
+}

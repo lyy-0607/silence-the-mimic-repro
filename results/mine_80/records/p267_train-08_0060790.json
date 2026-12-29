@@ -1,0 +1,1 @@
+{"utt_id": "p267_train-08_0060790", "speaker": "p267", "target_speaker": "p287", "seconds": 3.716, "protect_seconds": 2.242, "freevc_cos_clean_protected": 0.70919, "freevc_to_self_after": 0.74529, "freevc_to_target_before": 0.61647, "freevc_to_target_after": 0.96132, "snr_db": 10.413, "peak": 0.37221}

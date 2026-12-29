@@ -1,0 +1,20 @@
+# 复现时实际测试过的版本写在注释里 (Python 3.11, Windows, torch 2.14.1 + CUDA 12.6)
+# 2026-12-23 在全新环境里按本文件从零安装 (装到的是 torch 2.16.0 CPU 版) 并跑通了 README 第 3 节的全部命令
+# 安装：python -m pip install -r requirements.txt
+# 有 NVIDIA 显卡：再按 PyTorch 官网的命令装 CUDA 版的 torch / torchaudio (Windows 上直接 pip install torch 是 CPU 版)
+torch>=2.4                 # 2.14.1+cu126
+torchaudio>=2.9,<3         # 2.11.1
+numpy>=1.26                # 2.4.6
+scipy>=1.11                # 1.17.1
+librosa>=0.10              # 0.11.0
+soundfile>=0.12            # 0.14.0  (0.13 起自带 MP3 / Opus / Vorbis 编解码)
+soxr>=0.5                  # 1.2.0
+webrtcvad-wheels>=2.0.14   # 2.0.14.post1  (FreeVC 说话人编码器的依赖；网页演示也用它检查录音里有没有说话声)
+# 评测
+pesq>=0.0.4                # 0.0.4
+pystoi>=0.4.1              # 0.4.1
+speechbrain>=1.0,<2        # 1.1.2
+# 网页演示、命令行工具与出图
+gradio>=5.0                # 6.34.0
+matplotlib>=3.7            # 3.11.2
+av>=10                     # 18.1.1  解码 m4a / aac / webm 这类手机和浏览器录音 (自带 FFmpeg)

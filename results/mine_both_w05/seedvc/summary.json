@@ -1,0 +1,165 @@
+{
+  "cloning_model": "Seed-VC seed-uvit-whisper-small-wavenet (PyPI seed-vc 0.4.3)",
+  "diffusion_steps": 25,
+  "cfg_rate": 0.7,
+  "seed": 0,
+  "source_rule": "next speaker's first test utterance",
+  "convert_seconds": {
+    "clean+none": {
+      "n": 416,
+      "mean": 1.115,
+      "median": 1.092,
+      "max": 3.2
+    },
+    "protected+none": {
+      "n": 416,
+      "mean": 1.08,
+      "median": 1.061,
+      "max": 1.7
+    }
+  },
+  "convert_seconds_all": {
+    "n": 832,
+    "mean": 1.097,
+    "median": 1.077,
+    "max": 3.2
+  },
+  "sv_models": {
+    "ecapa": {
+      "name": "SpeechBrain ECAPA-TDNN",
+      "threshold": 0.4244440793991089,
+      "eer": 0.007935026138909635,
+      "calibration": {
+        "n_positive": 520,
+        "n_negative": 53560,
+        "n_speakers": 104,
+        "calibrated_on": "data/vctk_16k/manifest.csv"
+      },
+      "purify": {
+        "none": {
+          "label": "无",
+          "clean": {
+            "n": 416,
+            "rejection_rate": 0.1418,
+            "rejection_rate_ci95": [
+              0.1116,
+              0.1786
+            ],
+            "similarity_mean": 0.5463
+          },
+          "protected": {
+            "n": 416,
+            "rejection_rate": 0.8462,
+            "rejection_rate_ci95": [
+              0.8083,
+              0.8776
+            ],
+            "similarity_mean": 0.3087
+          }
+        }
+      }
+    },
+    "xvect": {
+      "name": "SpeechBrain x-vector",
+      "threshold": 0.9486324787139893,
+      "eer": 0.075,
+      "calibration": {
+        "n_positive": 520,
+        "n_negative": 53560,
+        "n_speakers": 104,
+        "calibrated_on": "data/vctk_16k/manifest.csv"
+      },
+      "purify": {
+        "none": {
+          "label": "无",
+          "clean": {
+            "n": 416,
+            "rejection_rate": 0.3341,
+            "rejection_rate_ci95": [
+              0.2905,
+              0.3808
+            ],
+            "similarity_mean": 0.9539
+          },
+          "protected": {
+            "n": 416,
+            "rejection_rate": 0.6899,
+            "rejection_rate_ci95": [
+              0.6439,
+              0.7324
+            ],
+            "similarity_mean": 0.9434
+          }
+        }
+      }
+    },
+    "wavlm": {
+      "name": "WavLM-base-plus-sv",
+      "threshold": 0.8911691904067993,
+      "eer": 0.075,
+      "calibration": {
+        "n_positive": 520,
+        "n_negative": 53560,
+        "n_speakers": 104,
+        "calibrated_on": "data/vctk_16k/manifest.csv"
+      },
+      "purify": {
+        "none": {
+          "label": "无",
+          "clean": {
+            "n": 416,
+            "rejection_rate": 0.524,
+            "rejection_rate_ci95": [
+              0.476,
+              0.5716
+            ],
+            "similarity_mean": 0.8717
+          },
+          "protected": {
+            "n": 416,
+            "rejection_rate": 0.7981,
+            "rejection_rate_ci95": [
+              0.7569,
+              0.8338
+            ],
+            "similarity_mean": 0.8201
+          }
+        }
+      }
+    },
+    "campp": {
+      "name": "CAMPPlus (Seed-VC 的音色编码器)",
+      "threshold": 0.6137213110923767,
+      "eer": 0.03461538461538462,
+      "calibration": {
+        "n_positive": 520,
+        "n_negative": 53560,
+        "n_speakers": 104,
+        "calibrated_on": "data/vctk_16k/manifest.csv"
+      },
+      "purify": {
+        "none": {
+          "label": "无",
+          "clean": {
+            "n": 416,
+            "rejection_rate": 0.0769,
+            "rejection_rate_ci95": [
+              0.055,
+              0.1066
+            ],
+            "similarity_mean": 0.7262
+          },
+          "protected": {
+            "n": 416,
+            "rejection_rate": 0.7957,
+            "rejection_rate_ci95": [
+              0.7543,
+              0.8316
+            ],
+            "similarity_mean": 0.545
+          }
+        }
+      }
+    }
+  }
+}

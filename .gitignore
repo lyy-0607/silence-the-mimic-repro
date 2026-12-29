@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv_seedvc/
+# 数据与模型体积大，不进仓库：数据见 README，模型用 scripts/download_models.py 下载
+data/
+artifacts/
+pretrained_models/
+dist/
+# 实验结果里的音频体积很大，不入库 (指标表、图、逐条记录保留)
+results/**/audio/
+results/**/refs/
+*.part
+results/**/*.partial.jsonl
+# Seed-VC 的转换日志几乎全是进度条，不入库
+results/**/convert.log
+# 机理分析的中间文件 (处理后的语音)
+results/**/survival/

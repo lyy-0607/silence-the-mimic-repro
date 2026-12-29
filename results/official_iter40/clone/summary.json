@@ -1,0 +1,34 @@
+{
+  "run": "results/official_iter40",
+  "sv_threshold": 0.42444,
+  "source_rule": "next speaker's first test utterance",
+  "purify": "none",
+  "none": {
+    "clean": {
+      "n": 104,
+      "rejection_rate": 0.4615,
+      "rejection_rate_ci95": [
+        0.3688,
+        0.557
+      ],
+      "sv_victim_mean": 0.4316,
+      "sv_target_mean": 0.0667,
+      "sv_source_mean": 0.1828,
+      "freevc_victim_mean": 0.8104,
+      "freevc_target_mean": 0.6153
+    },
+    "protected": {
+      "n": 104,
+      "rejection_rate": 0.9519,
+      "rejection_rate_ci95": [
+        0.8924,
+        0.9793
+      ],
+      "sv_victim_mean": 0.1844,
+      "sv_target_mean": 0.2205,
+      "sv_source_mean": 0.191,
+      "freevc_victim_mean": 0.726,
+      "freevc_target_mean": 0.7278
+    }
+  }
+}

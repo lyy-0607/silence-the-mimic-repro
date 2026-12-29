@@ -1,0 +1,1 @@
+{"utt_id": "p360_train-04_0030544", "speaker": "p360", "target_speaker": "p295", "seconds": 3.562, "protect_seconds": 4.0003, "freevc_cos_clean_protected": 0.81847, "freevc_to_self_after": 0.85977, "freevc_to_target_before": 0.63303, "freevc_to_target_after": 0.89497, "snr_db": 10.078, "peak": 0.65774}

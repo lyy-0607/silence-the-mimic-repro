@@ -1,0 +1,33 @@
+{
+  "engine": "official",
+  "device": "cuda:0",
+  "seed": 42,
+  "n_utterances": 104,
+  "speakers": 104,
+  "config": {
+    "iterations": 20,
+    "learning_rate": 1.0,
+    "lr_gamma": 0.9,
+    "n_fft": 512,
+    "hop_length": 256,
+    "scale_factor": 10000.0,
+    "log_epsilon": 1e-05,
+    "noise_std": 0.001,
+    "inaudible_headroom_multiplier": 1.0,
+    "inaudible_headroom_shift": 0.0,
+    "inaudible_floor": -4.0,
+    "audible_headroom": 0.15,
+    "audible_floor": -0.15,
+    "audible_weight": 1.0,
+    "tv_weight": 0.2,
+    "tv_lags": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "target_rank": 6
+  },
+  "bank": "artifacts/freevc_bank.pt",
+  "checkpoint_sha256": "bc7ff82ef75becd495aab2ede3a8220da393a717f178ae9534df355a6173bbca"
+}
