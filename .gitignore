@@ -6,6 +6,7 @@ __pycache__/
 data/
 artifacts/
 pretrained_models/
+pretrained_models.zip
 dist/
 # 实验结果里的音频体积很大，不入库 (指标表、图、逐条记录保留)
 results/**/audio/
